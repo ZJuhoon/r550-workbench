@@ -150,3 +150,29 @@ Dataset photographs, model weights and run captures are **not** committed. `r550
 in this pack is the 2026-12-12 snapshot — newer than the curated `workbench/` copy; both are kept
 for the record. `tech-pack-20261212/logs/.../r550_field_logs20.tar.gz` was dropped because the same
 logs are present unpacked.
+
+---
+
+## Control-chain snapshot, tools and YOLO data (added 2026-12-20, second batch)
+
+- **`control-chain/`** — the 2026-12-12 "R550 四房间巡航与底盘速度下发" source selection
+  (24 files): the speed-command path from `r550_cruise_task.py` (`select_leg` / `drive`) through
+  `FollowPath` → `field_run.py` → Nav2 `controller_server.cpp` → `collision_monitor_node.cpp`
+  → chassis `wheeltec_robot.cpp` → STM32 serial. It includes six modified
+  `navigation2-humble` sources (`spin.cpp`, `collision_monitor_node.cpp`, `polygon.cpp`,
+  `controller_server.cpp`, `optimizer.cpp`, `nav2_rotation_shim_controller.cpp`) plus the
+  Wheeltec chassis source used for the serial write. Read its `README.md` first.
+- **`tools/`** — 14 curated scripts from the working directory: dataset build / auto-labelling
+  (`build_dataset.py`, `convert_rc.py`, `autolabel_7cls.py`, `autolabel_apple.py`), probes
+  (`chain_probe.py`, `cmdvel_probe.py`, `goal_recorder.py`, `motion_probe.py`,
+  `scan_sectors.py`, `stop_zone_probe.py`, `direct_goal2.py`), simulation helpers
+  (`make_sim_params.py`, `make_world.py`) and the source-PDF builder. Local paths are
+  placeholders (`<project-root>`, `<dataset-root>`, `~`).
+- **`yolo/` data and weights** — `yolo/data/r550_yolo11s_7class_dataset_and_results.zip`
+  (73.5 MB: 283 images + YOLO labels + data.yaml + provenance + metrics + report),
+  `yolo/weights/r550_yolo11s_7class.pt` (18.3 MB), `yolo/preview_conf070.jpg`,
+  `yolo/train_detector.py`, `yolo/results.csv`, `yolo/test_metrics.json`,
+  `yolo/workbench_comparison.json`, `yolo/rc_boxes_on_sheets.txt`.
+
+These large binaries are committed for convenience, not via Git LFS. Dataset photographs are the
+team's own robot-camera captures; check them for bystanders before redistribution.

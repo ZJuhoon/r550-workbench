@@ -102,3 +102,29 @@ package and `workbench/` were not modified by this round.
 Not added: dataset photographs (venue images), model weights (`.pt`/`.onnx`), run captures,
 `R550-control` / `R550-control-080` snapshots (superseded by `tech-pack` code), and the
 `R550-*.tar.gz` full-search archives.
+
+---
+
+## 2026-12-20 second batch — control-chain, tools, YOLO data and weights
+
+Added: `control-chain/` (24 files from `R550-control.zip`), `tools/` (14 curated scripts from
+`default-workspace/r550/`), and the YOLO dataset zip / weights / preview / metrics under `yolo/`.
+
+| Region | Change |
+|---|---|
+| `tools/*.py` | Windows project, dataset and Codex output paths → `<project-root>`, `<dataset-root>`, `<handoff-root>`, `<codex-outputs>`; `/home/wheeltec` → `~` |
+| `control-chain/r550_install_collision_guard_v2.py` | `/home/wheeltec` → `~` |
+| `yolo/train_detector.py`, metrics, preview, dataset zip, `.pt` weights | copied as-is (text scan of the scripts found no credentials; weights and images carry no text) |
+
+**Excluded on purpose** — several analysis scripts in the working directory contain a
+**plaintext server IP / username / password** (for example `cloud_direct_check.py`,
+`cloud_status_report.py`, `server_health.py`, `server_facts.py`, `nginx_facts.py`,
+`dsh_ssh.py`, `deploy_bridge.py`, `draw_arch*.py`, `q_cmds.py`, `q_bridge_now.py`,
+`train_yolo.py`, `vm_voice_test.py`). None of them were copied into the repository. If those
+files were ever shared elsewhere, the server password should be rotated. `cloud_check2.py` /
+`cloud_probe*.py` were also skipped (hard-coded server URL).
+
+Skipped as superseded / low value: the earlier three-class weights
+(`R550-YOLO11s-书橙子香蕉.pt`), `R550-YOLO11s-标注与测试结果.zip`, old control snapshots
+(`R550-control-080.zip`, `R550-arrival-zones.zip`), the RDK X5 ONNX/BPU binaries inside the
+VM archive, and `datasets/rc_raw` (534 MB raw captures).

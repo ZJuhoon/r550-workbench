@@ -1,0 +1,161 @@
+{
+  "images": 60,
+  "imgsz": 320,
+  "thresholds": [
+    0.45,
+    0.7
+  ],
+  "match_iou": 0.5,
+  "original": {
+    "0.45": {
+      "book": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 4
+      },
+      "orange": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "banana": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "apple": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 2
+      },
+      "keyboard": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 2
+      },
+      "scissors": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "mouse": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1
+      }
+    },
+    "0.70": {
+      "book": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 4
+      },
+      "orange": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "banana": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "apple": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 2
+      },
+      "keyboard": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 3
+      },
+      "scissors": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "mouse": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1
+      }
+    }
+  },
+  "trained": {
+    "0.45": {
+      "book": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 1
+      },
+      "orange": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "banana": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "apple": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "keyboard": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "scissors": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "mouse": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "0.70": {
+      "book": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 2
+      },
+      "orange": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 0
+      },
+      "banana": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1
+      },
+      "apple": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0
+      },
+      "keyboard": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 1
+      },
+      "scissors": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 2
+      },
+      "mouse": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 1
+      }
+    }
+  }
+}

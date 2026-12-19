@@ -1,0 +1,65 @@
+{
+  "weights": "C:\\Users\\zero\\Documents\\Codex\\2026-12-10\\zhe\\work\\r550-yolo-combined\\run\\train\\weights\\best.pt",
+  "device": "0",
+  "imgsz": 512,
+  "epochs_requested": 44,
+  "overall": {
+    "precision": 0.945119971880953,
+    "recall": 0.9664603915134784,
+    "map50": 0.9898051948051948,
+    "map50_95": 0.7723130230880229
+  },
+  "per_class": {
+    "book": {
+      "precision": 1.0,
+      "recall": 0.7902942652322342,
+      "map50": 0.995,
+      "map50_95": 0.695125
+    },
+    "orange": {
+      "precision": 0.9757566469981791,
+      "recall": 1.0,
+      "map50": 0.995,
+      "map50_95": 0.8230277777777777
+    },
+    "banana": {
+      "precision": 0.906811679578374,
+      "recall": 0.9749284753621148,
+      "map50": 0.9768181818181818,
+      "map50_95": 0.8098181818181818
+    },
+    "apple": {
+      "precision": 0.9752229420262271,
+      "recall": 1.0,
+      "map50": 0.995,
+      "map50_95": 0.7744500000000001
+    },
+    "keyboard": {
+      "precision": 0.9054570024148222,
+      "recall": 1.0,
+      "map50": 0.995,
+      "map50_95": 0.852111111111111
+    },
+    "scissors": {
+      "precision": 0.8919447893188475,
+      "recall": 1.0,
+      "map50": 0.9768181818181818,
+      "map50_95": 0.5561590909090909
+    },
+    "mouse": {
+      "precision": 0.9606467428302207,
+      "recall": 1.0,
+      "map50": 0.995,
+      "map50_95": 0.8955
+    }
+  },
+  "names": {
+    "0": "book",
+    "1": "orange",
+    "2": "banana",
+    "3": "apple",
+    "4": "keyboard",
+    "5": "scissors",
+    "6": "mouse"
+  }
+}
