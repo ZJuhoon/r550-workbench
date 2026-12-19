@@ -1,0 +1,1 @@
+[INFO] [1797010382.542298392] [r550_depth_obstacle_filter]: depth obstacle filter: /camera/depth/points / /camera/depth_registered/points -> /r550/depth_obstacles in base_footprint

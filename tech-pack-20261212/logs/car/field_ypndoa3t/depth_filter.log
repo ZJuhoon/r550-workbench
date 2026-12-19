@@ -1,0 +1,2 @@
+[INFO] [1797011273.076370658] [r550_depth_obstacle_filter]: depth obstacle filter: /camera/depth/points / /camera/depth_registered/points -> /r550/depth_obstacles in base_footprint
+[WARN] [1797011273.305083323] [r550_depth_obstacle_filter]: depth transform camera_depth_optical_frame -> base_footprint unavailable: "base_footprint" passed to lookupTransform argument target_frame does not exist. 

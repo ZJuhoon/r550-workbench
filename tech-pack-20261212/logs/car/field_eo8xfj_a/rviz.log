@@ -1,0 +1,6 @@
+[INFO] [1796995909.567902468] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1796995909.568421512] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[INFO] [1796995912.869652486] [rclcpp]: signal_handler(signum=2)
+[INFO] [1796995915.122655106] [rviz2]: Stereo is NOT SUPPORTED
+terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+  what():  failed to create guard condition: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67

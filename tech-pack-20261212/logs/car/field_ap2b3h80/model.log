@@ -1,0 +1,27 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-12-04-46-934538-wheeltec-25458
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [25537]
+[INFO] [static_transform_publisher-2]: process started with pid [25541]
+[INFO] [static_transform_publisher-3]: process started with pid [25543]
+[INFO] [static_transform_publisher-4]: process started with pid [25545]
+[static_transform_publisher-2] [INFO] [1797048288.631781266] [base_to_link]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_footprint' to 'base_link'
+[static_transform_publisher-3] [INFO] [1797048288.990335815] [base_to_gyro]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-3] from 'base_footprint' to 'gyro_link'
+[static_transform_publisher-4] [INFO] [1797048289.078068848] [base_to_laser]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.031630', '0.000090', '0.095020')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_footprint' to 'laser'
+[robot_state_publisher-1] [WARN] [1797048289.417249689] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-1] [INFO] [1797048289.417898522] [robot_state_publisher_mini_mec]: got segment base_link
+[robot_state_publisher-1] [INFO] [1797048289.418227980] [robot_state_publisher_mini_mec]: got segment camera_link
+[robot_state_publisher-1] [INFO] [1797048289.418283980] [robot_state_publisher_mini_mec]: got segment controller_link
+[robot_state_publisher-1] [INFO] [1797048289.418321272] [robot_state_publisher_mini_mec]: got segment laser_link
+[robot_state_publisher-1] [INFO] [1797048289.418356105] [robot_state_publisher_mini_mec]: got segment lb_wheel_link
+[robot_state_publisher-1] [INFO] [1797048289.418390022] [robot_state_publisher_mini_mec]: got segment lf_wheel_link
+[robot_state_publisher-1] [INFO] [1797048289.418424022] [robot_state_publisher_mini_mec]: got segment rb_wheel_link
+[robot_state_publisher-1] [INFO] [1797048289.418456938] [robot_state_publisher_mini_mec]: got segment rf_wheel_link

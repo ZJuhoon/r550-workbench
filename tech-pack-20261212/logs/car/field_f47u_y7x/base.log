@@ -1,0 +1,12 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-01-42-11-727852-wheeltec-25171
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [wheeltec_robot_node-1]: process started with pid [25223]
+[wheeltec_robot_node-1] [INFO] [1797010933.053153713] [wheeltec_robot]: wheeltec_robot Data ready
+[wheeltec_robot_node-1] [INFO] [1797010933.065926660] [wheeltec_robot]: wheeltec_robot serial port opened
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[wheeltec_robot_node-1] [INFO] [1797011237.606286494] [rclcpp]: signal_handler(signum=2)
+[INFO] [wheeltec_robot_node-1]: sending signal 'SIGINT' to process[wheeltec_robot_node-1]
+[wheeltec_robot_node-1] [INFO] [1797011237.643818900] [rclcpp]: signal_handler(signum=2)
+[wheeltec_robot_node-1] [ERROR] [1797011237.649310333] [wheeltec_robot]: unexpectedly failed whith failed to create guard condition: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+[wheeltec_robot_node-1] [INFO] [1797011237.662519957] [wheeltec_robot]: Shutting down
+[INFO] [wheeltec_robot_node-1]: process has finished cleanly [pid 25223]

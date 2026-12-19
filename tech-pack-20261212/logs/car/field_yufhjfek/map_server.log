@@ -1,0 +1,24 @@
+[INFO] [1797046967.226231873] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797046967.226903075] [map_server]: Creating
+[INFO] [1797046968.809490294] [map_server]: Configuring
+[INFO] [map_io]: Loading yaml file: ~/.local/state/r550/diagnostics/field_yufhjfek/map.yaml
+[DEBUG] [map_io]: resolution: 0.05
+[DEBUG] [map_io]: origin[0]: -15.9
+[DEBUG] [map_io]: origin[1]: -8.86
+[DEBUG] [map_io]: origin[2]: 0
+[DEBUG] [map_io]: free_thresh: 0.196
+[DEBUG] [map_io]: occupied_thresh: 0.65
+[DEBUG] [map_io]: mode: trinary
+[DEBUG] [map_io]: negate: 0
+[INFO] [map_io]: Loading image_file: ~/maps/r550_room_20261117_205100_table_closed_solid.pgm
+[DEBUG] [map_io]: Read map ~/maps/r550_room_20261117_205100_table_closed_solid.pgm: 699 X 495 map @ 0.05 m/cell
+[INFO] [1797046969.283266561] [map_server]: Activating
+[INFO] [1797046969.285874746] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1797047893.487641128] [rclcpp]: signal_handler(signum=2)
+[INFO] [1797047893.557734816] [map_server]: Destroying
+terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+  what():  Couldn't initialize rcl timer handle: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+Magick: abort due to signal 6 (SIGABRT) "Abort"...

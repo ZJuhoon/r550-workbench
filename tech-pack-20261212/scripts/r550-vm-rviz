@@ -1,0 +1,10 @@
+#!/bin/bash
+# r550-vm-rviz — show the car's map / scan / TF on the VM (RViz no longer runs on the car).
+set -e
+source /opt/ros/humble/setup.bash
+export ROS_DOMAIN_ID=186
+export ROS_LOCALHOST_ONLY=0
+export DISPLAY=:0
+export XAUTHORITY=/run/user/1000/gdm/Xauthority
+export QT_QPA_PLATFORM=xcb
+exec rviz2 -d "$HOME/.local/share/r550_workbench/field_vm.rviz" "$@"

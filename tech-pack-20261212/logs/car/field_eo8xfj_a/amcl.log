@@ -1,0 +1,24 @@
+[INFO] [1796995899.951014021] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796995899.958703021] [amcl]: Creating
+[INFO] [1796995902.493524080] [amcl]: Configuring
+[INFO] [1796995902.494043291] [amcl]: initTransforms
+[INFO] [1796995902.587159874] [amcl]: initPubSub
+[INFO] [1796995902.663293365] [amcl]: Subscribed to map topic.
+[INFO] [1796995902.701897780] [amcl]: Received a 699 X 495 map @ 0.050 m/pix
+[INFO] [1796995902.824050351] [amcl]: Activating
+[INFO] [1796995902.824244102] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1796995906.616569063] [amcl]: createLaserObject
+[WARN] [1796995906.813308550] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1796995908.815786227] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1796995910.070520545] [amcl]: initialPoseReceived
+[WARN] [1796995910.071087423] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1796995910.070788 but the latest data is at time 1796995910.022091, when looking up transform from frame [base_footprint] to frame [odom_combined])
+[INFO] [1796995910.071278049] [amcl]: Setting pose (1796995910.071271): 0.122 1.314 1.808
+[INFO] [1796998107.217122743] [rclcpp]: signal_handler(signum=2)
+Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+         at line 127 in ./src/class_loader.cpp
+[INFO] [1796998107.415426588] [amcl]: Destroying
+terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+  what():  Couldn't initialize rcl timer handle: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67

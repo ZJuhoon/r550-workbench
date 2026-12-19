@@ -1,0 +1,5 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-02-21-18-044254-wheeltec-35975
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [wheeltec_robot_node-1]: process started with pid [36026]
+[wheeltec_robot_node-1] [INFO] [1797013278.717661608] [wheeltec_robot]: wheeltec_robot Data ready
+[wheeltec_robot_node-1] [INFO] [1797013278.719574025] [wheeltec_robot]: wheeltec_robot serial port opened

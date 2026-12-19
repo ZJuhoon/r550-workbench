@@ -1,0 +1,10 @@
+free_thresh: 0.196
+image: ~/maps/r550_room_20261117_205100_table_closed_solid.pgm
+mode: trinary
+negate: 0
+occupied_thresh: 0.65
+origin:
+- -15.9
+- -8.86
+- 0
+resolution: 0.05

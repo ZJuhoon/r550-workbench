@@ -1,0 +1,264 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-01-55-01-795790-wheeltec-29081
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [collision_monitor-1]: process started with pid [29082]
+[INFO] [controller_server-2]: process started with pid [29084]
+[INFO] [smoother_server-3]: process started with pid [29086]
+[INFO] [planner_server-4]: process started with pid [29088]
+[INFO] [behavior_server-5]: process started with pid [29090]
+[INFO] [bt_navigator-6]: process started with pid [29092]
+[INFO] [waypoint_follower-7]: process started with pid [29094]
+[INFO] [lifecycle_manager-8]: process started with pid [29096]
+[smoother_server-3] [INFO] [1797011706.238547702] [smoother_server]: 
+[smoother_server-3] 	smoother_server lifecycle node launched. 
+[smoother_server-3] 	Waiting on external lifecycle transitions to activate
+[smoother_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-3] [INFO] [1797011706.551523314] [smoother_server]: Creating smoother server
+[lifecycle_manager-8] [INFO] [1797011707.734388550] [lifecycle_manager_navigation]: Creating
+[collision_monitor-1] [INFO] [1797011707.745207732] [collision_monitor]: 
+[collision_monitor-1] 	collision_monitor lifecycle node launched. 
+[collision_monitor-1] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1797011708.228419717] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[planner_server-4] [INFO] [1797011708.368329291] [planner_server]: 
+[planner_server-4] 	planner_server lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1797011708.930335207] [planner_server]: Creating
+[waypoint_follower-7] [INFO] [1797011709.068739535] [waypoint_follower]: 
+[waypoint_follower-7] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-7] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-7] [INFO] [1797011709.225381317] [waypoint_follower]: Creating
+[behavior_server-5] [INFO] [1797011709.339464038] [behavior_server]: 
+[behavior_server-5] 	behavior_server lifecycle node launched. 
+[behavior_server-5] 	Waiting on external lifecycle transitions to activate
+[behavior_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-6] [INFO] [1797011709.428800152] [bt_navigator]: 
+[bt_navigator-6] 	bt_navigator lifecycle node launched. 
+[bt_navigator-6] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-6] [INFO] [1797011709.429454650] [bt_navigator]: Creating
+[controller_server-2] [INFO] [1797011709.733783154] [controller_server]: 
+[controller_server-2] 	controller_server lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1797011710.420142511] [lifecycle_manager_navigation]: Waiting for service collision_monitor/get_state...
+[planner_server-4] [INFO] [1797011710.528105996] [global_costmap.global_costmap]: 
+[planner_server-4] 	global_costmap lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1797011710.546335577] [controller_server]: Creating controller server
+[planner_server-4] [INFO] [1797011710.622402348] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-2] [INFO] [1797011713.421454332] [local_costmap.local_costmap]: 
+[controller_server-2] 	local_costmap lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1797011713.431661599] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1797011713.488997166] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1797011713.489669664] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-1] [INFO] [1797011713.498840308] [collision_monitor]: Configuring
+[collision_monitor-1] [INFO] [1797011713.620896424] [collision_monitor]: [StopZone]: Creating Polygon
+[collision_monitor-1] [INFO] [1797011713.645570863] [collision_monitor]: [SlowZone]: Creating Polygon
+[collision_monitor-1] [INFO] [1797011713.682541730] [collision_monitor]: [scan]: Creating Scan
+[collision_monitor-1] [INFO] [1797011713.708505957] [collision_monitor]: [depth_obstacles]: Creating PointCloud
+[lifecycle_manager-8] [INFO] [1797011713.764068612] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-2] [INFO] [1797011713.766406398] [controller_server]: Configuring controller interface
+[controller_server-2] [INFO] [1797011713.770233138] [controller_server]: getting goal checker plugins..
+[controller_server-2] [INFO] [1797011713.770481096] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-2] [INFO] [1797011713.770669762] [local_costmap.local_costmap]: Configuring
+[controller_server-2] [INFO] [1797011713.865700195] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[controller_server-2] [INFO] [1797011713.942491338] [local_costmap.local_costmap]: Subscribed to Topics: scan depth_obstacles
+[controller_server-2] [INFO] [1797011714.073558431] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-2] [INFO] [1797011714.073738681] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-2] [INFO] [1797011714.085068361] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-2] [INFO] [1797011714.237473860] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-2] [INFO] [1797011714.248069042] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-2] [INFO] [1797011714.249699954] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-2] [INFO] [1797011714.295767840] [controller_server]: Created controller : FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1797011714.334249370] [controller_server]: Created internal controller for rotation shimming: FollowPath of type nav2_mppi_controller::MPPIController
+[controller_server-2] [INFO] [1797011714.371696736] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-2] [INFO] [1797011714.410015475] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-2] [INFO] [1797011714.410217724] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-2] [INFO] [1797011714.430613841] [controller_server]: ObstaclesCritic instantiated with 1 power and 30.000000 / 1.500000 weights. Critic will collision check based on footprint cost.
+[controller_server-2] [INFO] [1797011714.432555877] [controller_server]: Critic loaded : mppi::critics::ObstaclesCritic
+[controller_server-2] [INFO] [1797011714.445490470] [controller_server]: GoalCritic instantiated with 1 power and 15.000000 weight.
+[controller_server-2] [INFO] [1797011714.445667262] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-2] [INFO] [1797011714.454545615] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-2] [INFO] [1797011714.454726448] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-2] [INFO] [1797011714.469828702] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 25.000000 weight
+[controller_server-2] [INFO] [1797011714.470002285] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-2] [INFO] [1797011714.479553428] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-2] [INFO] [1797011714.500238877] [controller_server]: PathAngleCritic instantiated with 1 power and 4.000000 weight. Reversing not allowed.
+[controller_server-2] [INFO] [1797011714.500417418] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-2] [INFO] [1797011714.509905228] [controller_server]: PreferForwardCritic instantiated with 1 power and 1.500000 weight.
+[controller_server-2] [INFO] [1797011714.510074061] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-2] [INFO] [1797011714.511489557] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1797011714.558185109] [MPPIController]: Configured MPPI Controller: FollowPath
+[controller_server-2] [INFO] [1797011714.594287978] [controller_server]: Created controller : CruisePath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1797011714.612299725] [controller_server]: Created internal controller for rotation shimming: CruisePath of type nav2_mppi_controller::MPPIController
+[controller_server-2] [INFO] [1797011714.639876282] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-2] [INFO] [1797011714.656199033] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-2] [INFO] [1797011714.656402782] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-2] [INFO] [1797011714.680496265] [controller_server]: ObstaclesCritic instantiated with 1 power and 30.000000 / 1.500000 weights. Critic will collision check based on footprint cost.
+[controller_server-2] [INFO] [1797011714.680707847] [controller_server]: Critic loaded : mppi::critics::ObstaclesCritic
+[controller_server-2] [INFO] [1797011714.691997486] [controller_server]: GoalCritic instantiated with 1 power and 15.000000 weight.
+[controller_server-2] [INFO] [1797011714.692189944] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-2] [INFO] [1797011714.702912459] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-2] [INFO] [1797011714.703138667] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-2] [INFO] [1797011714.729647643] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 25.000000 weight
+[controller_server-2] [INFO] [1797011714.729851851] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-2] [INFO] [1797011714.746338019] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-2] [INFO] [1797011714.771744456] [controller_server]: PathAngleCritic instantiated with 1 power and 4.000000 weight. Reversing not allowed.
+[controller_server-2] [INFO] [1797011714.771960080] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-2] [INFO] [1797011714.785977629] [controller_server]: PreferForwardCritic instantiated with 1 power and 1.500000 weight.
+[controller_server-2] [INFO] [1797011714.786155503] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-2] [INFO] [1797011714.787316917] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1797011714.815824180] [MPPIController]: Configured MPPI Controller: CruisePath
+[controller_server-2] [INFO] [1797011714.815940763] [controller_server]: Controller Server has FollowPath CruisePath  controllers available.
+[lifecycle_manager-8] [INFO] [1797011714.919865465] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-3] [INFO] [1797011714.922386667] [smoother_server]: Configuring smoother server
+[smoother_server-3] [INFO] [1797011715.053424843] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-3] [INFO] [1797011715.065327563] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-8] [INFO] [1797011715.153206262] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-4] [INFO] [1797011715.154463218] [planner_server]: Configuring
+[planner_server-4] [INFO] [1797011715.154678342] [global_costmap.global_costmap]: Configuring
+[planner_server-4] [INFO] [1797011715.234754144] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-4] [INFO] [1797011715.276158666] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-4] [INFO] [1797011715.290282673] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-4] [INFO] [1797011715.290438339] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-4] [INFO] [1797011715.305285469] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-4] [INFO] [1797011715.343887374] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 699 X 495 at 0.050000 m/pix
+[planner_server-4] [INFO] [1797011715.376493168] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-4] [INFO] [1797011715.376714042] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-4] [INFO] [1797011715.396458035] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-4] [INFO] [1797011715.529284040] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-4] [INFO] [1797011715.529480956] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1797011715.538930224] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-8] [INFO] [1797011715.657576014] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-5] [INFO] [1797011715.661106255] [behavior_server]: Configuring
+[behavior_server-5] [INFO] [1797011715.774963223] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-5] [INFO] [1797011715.790871809] [behavior_server]: Configuring spin
+[behavior_server-5] [INFO] [1797011715.922824274] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-5] [INFO] [1797011715.939876648] [behavior_server]: Configuring wait
+[lifecycle_manager-8] [INFO] [1797011716.012426135] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1797011716.021191905] [bt_navigator]: Configuring
+[lifecycle_manager-8] [INFO] [1797011717.112006117] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-7] [INFO] [1797011717.113685613] [waypoint_follower]: Configuring
+[waypoint_follower-7] [INFO] [1797011717.293847249] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-8] [INFO] [1797011717.305268929] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-1] [INFO] [1797011717.308980669] [collision_monitor]: Activating
+[collision_monitor-1] [INFO] [1797011717.309412085] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797011717.448852447] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-8] [INFO] [1797011717.449032947] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-2] [INFO] [1797011717.450158610] [controller_server]: Activating
+[controller_server-2] [INFO] [1797011717.450364443] [local_costmap.local_costmap]: Activating
+[controller_server-2] [INFO] [1797011717.450430901] [local_costmap.local_costmap]: Checking transform
+[controller_server-2] [INFO] [1797011717.450926817] [local_costmap.local_costmap]: start
+[controller_server-2] [INFO] [1797011717.672770141] [controller_server]: Activating controller: CruisePath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [WARN] [1797011717.673121307] [controller_server]: Parameter controller_server.verbose not found
+[controller_server-2] [INFO] [1797011717.673883555] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1797011717.675291843] [MPPIController]: Activated MPPI Controller: CruisePath
+[controller_server-2] [INFO] [1797011717.675397384] [controller_server]: Activating controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1797011717.675509717] [MPPIController]: Activated MPPI Controller: FollowPath
+[controller_server-2] [INFO] [1797011717.675594926] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797011717.803823732] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797011717.804074315] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-3] [INFO] [1797011717.805345728] [smoother_server]: Activating
+[smoother_server-3] [INFO] [1797011717.805545103] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797011717.946883335] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797011717.947121835] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-4] [INFO] [1797011717.948671747] [planner_server]: Activating
+[planner_server-4] [INFO] [1797011717.948983580] [global_costmap.global_costmap]: Activating
+[planner_server-4] [INFO] [1797011717.949126080] [global_costmap.global_costmap]: Checking transform
+[planner_server-4] [INFO] [1797011717.950286410] [global_costmap.global_costmap]: start
+[planner_server-4] [INFO] [1797011719.008032029] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1797011719.025206945] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797011719.153646208] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797011719.153843083] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-5] [INFO] [1797011719.155121913] [behavior_server]: Activating
+[behavior_server-5] [INFO] [1797011719.155272788] [behavior_server]: Activating spin
+[behavior_server-5] [INFO] [1797011719.155337454] [behavior_server]: Activating wait
+[behavior_server-5] [INFO] [1797011719.155409454] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797011719.290031452] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797011719.290219993] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1797011719.292593529] [bt_navigator]: Activating
+[bt_navigator-6] [INFO] [1797011720.210175909] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[planner_server-4] [WARN] [1797011720.291871830] [planner_server]: No planners specified in action call. Server will use only plugin GridBased  in server. This warning will appear once.
+[lifecycle_manager-8] [INFO] [1797011720.370800716] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-8] [INFO] [1797011720.371022133] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-7] [INFO] [1797011720.373232210] [waypoint_follower]: Activating
+[waypoint_follower-7] [INFO] [1797011720.373419668] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797011720.536835969] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-8] [INFO] [1797011720.537000802] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1797011720.537102843] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-6] [INFO] [1797011730.085428812] [bt_navigator]: Begin navigating from current location (0.12, 1.32) to (-0.00, 1.80)
+[controller_server-2] [INFO] [1797011730.122436515] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [WARN] [1797011730.122899891] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-2] [INFO] [1797011730.126721649] [controller_server]: Optimizer reset
+[collision_monitor-1] [INFO] [1797011730.167969070] [collision_monitor]: Robot to stop due to StopZone polygon
+[bt_navigator-6] [INFO] [1797011754.386314252] [bt_navigator]: Goal canceled
+[bt_navigator-6] [WARN] [1797011754.386664586] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-2] [INFO] [1797011754.423383197] [controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-2] [WARN] [1797011754.424535490] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-2] [INFO] [1797011780.482376692] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011780.078 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011780.651709344] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011780.247 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011780.821820623] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011780.384 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011780.962473145] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011780.553 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011781.088456184] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011780.682 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011781.346887646] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011780.917 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011781.469936055] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011781.049 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011781.587391080] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011781.148 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011781.724003261] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011781.314 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011781.883576895] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011781.483 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011782.040960026] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011781.648 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011782.168593650] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011781.758 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011782.397766021] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011782.006 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011782.573493680] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011782.179 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011782.741600494] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011782.343 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011782.882076180] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011782.484 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011783.021436989] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797011782.613 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797011912.635704206] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1797011912.303 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[bt_navigator-6] [INFO] [1797012162.151072728] [bt_navigator]: Begin navigating from current location (-0.00, 1.38) to (-0.19, 1.85)
+[controller_server-2] [INFO] [1797012162.174761459] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797012162.175471083] [controller_server]: Optimizer reset
+[collision_monitor-1] [INFO] [1797012162.211187763] [collision_monitor]: Robot to continue normal operation
+[collision_monitor-1] [INFO] [1797012162.311944972] [collision_monitor]: Robot to slowdown for 85.000000 percents due to SlowZone polygon
+[bt_navigator-6] [INFO] [1797012187.178576212] [bt_navigator]: Goal canceled
+[bt_navigator-6] [WARN] [1797012187.178766086] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-2] [INFO] [1797012187.275179956] [controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-2] [WARN] [1797012187.275491706] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[collision_monitor-1] [INFO] [1797012187.317846167] [collision_monitor]: Robot to continue normal operation
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[planner_server-4] [INFO] [1797012729.542858564] [rclcpp]: signal_handler(signum=2)
+[lifecycle_manager-8] [INFO] [1797012729.542842439] [rclcpp]: signal_handler(signum=2)
+[controller_server-2] [INFO] [1797012729.542866397] [rclcpp]: signal_handler(signum=2)
+[behavior_server-5] [INFO] [1797012729.542867897] [rclcpp]: signal_handler(signum=2)
+[waypoint_follower-7] [INFO] [1797012729.546589639] [rclcpp]: signal_handler(signum=2)
+[smoother_server-3] [INFO] [1797012729.547114596] [rclcpp]: signal_handler(signum=2)
+[collision_monitor-1] [INFO] [1797012729.547339637] [rclcpp]: signal_handler(signum=2)
+[INFO] [lifecycle_manager-8]: sending signal 'SIGINT' to process[lifecycle_manager-8]
+[INFO] [waypoint_follower-7]: sending signal 'SIGINT' to process[waypoint_follower-7]
+[INFO] [bt_navigator-6]: sending signal 'SIGINT' to process[bt_navigator-6]
+[INFO] [behavior_server-5]: sending signal 'SIGINT' to process[behavior_server-5]
+[ERROR] [lifecycle_manager-8]: process has died [pid 29096, exit code -2, cmd '~/wheeltec_ros2/install/nav2_lifecycle_manager/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args --log-level info --ros-args -r __node:=lifecycle_manager_navigation --params-file /tmp/launch_params_8ci8c6hm --params-file /tmp/launch_params_x5ja8kv6 --params-file /tmp/launch_params__qrm_vne'].
+[ERROR] [waypoint_follower-7]: process has died [pid 29094, exit code -2, cmd '~/wheeltec_ros2/install/nav2_waypoint_follower/lib/nav2_waypoint_follower/waypoint_follower --ros-args --log-level info --ros-args -r __node:=waypoint_follower --params-file /tmp/tmp6ftx_on_ -r /tf:=tf -r /tf_static:=tf_static -r /cmd_vel:=/cmd_vel_nav'].
+[INFO] [planner_server-4]: sending signal 'SIGINT' to process[planner_server-4]
+[INFO] [smoother_server-3]: sending signal 'SIGINT' to process[smoother_server-3]
+[INFO] [controller_server-2]: sending signal 'SIGINT' to process[controller_server-2]
+[ERROR] [bt_navigator-6]: process has died [pid 29092, exit code -2, cmd '~/wheeltec_ros2/install/nav2_bt_navigator/lib/nav2_bt_navigator/bt_navigator --ros-args --log-level info --ros-args -r __node:=bt_navigator --params-file /tmp/tmpxc5it9fk -r /tf:=tf -r /tf_static:=tf_static -r /cmd_vel:=/cmd_vel_nav'].
+[INFO] [collision_monitor-1]: sending signal 'SIGINT' to process[collision_monitor-1]
+[ERROR] [behavior_server-5]: process has died [pid 29090, exit code -2, cmd '~/wheeltec_ros2/install/nav2_behaviors/lib/nav2_behaviors/behavior_server --ros-args --log-level info --ros-args -r __node:=behavior_server --params-file /tmp/tmp7m_ftd2e -r /tf:=tf -r /tf_static:=tf_static -r /cmd_vel:=/cmd_vel_nav'].
+[ERROR] [smoother_server-3]: process has died [pid 29086, exit code -2, cmd '~/wheeltec_ros2/install/nav2_smoother/lib/nav2_smoother/smoother_server --ros-args --log-level info --ros-args -r __node:=smoother_server --params-file /tmp/tmp2vxbcnv0 -r /tf:=tf -r /tf_static:=tf_static -r /cmd_vel:=/cmd_vel_nav'].
+[bt_navigator-6] [INFO] [1797012729.555962742] [rclcpp]: signal_handler(signum=2)
+[collision_monitor-1] [INFO] [1797012729.833584230] [collision_monitor]: [StopZone]: Destroying Polygon
+[collision_monitor-1] [INFO] [1797012729.844091873] [collision_monitor]: [SlowZone]: Destroying Polygon
+[collision_monitor-1] [INFO] [1797012729.850210567] [collision_monitor]: [scan]: Destroying Scan
+[collision_monitor-1] [INFO] [1797012729.878431336] [collision_monitor]: [depth_obstacles]: Destroying PointCloud
+[planner_server-4] [INFO] [1797012729.922010528] [rclcpp]: signal_handler(signum=2)
+[ERROR] [collision_monitor-1]: process has died [pid 29082, exit code -2, cmd '~/wheeltec_ros2/install/nav2_collision_monitor/lib/nav2_collision_monitor/collision_monitor --ros-args --log-level info --ros-args -r __node:=collision_monitor --params-file ~/.local/state/r550/diagnostics/field_ypndoa3t/params.yaml'].
+[ERROR] [controller_server-2]: process has died [pid 29084, exit code -2, cmd '~/wheeltec_ros2/install/nav2_controller/lib/nav2_controller/controller_server --ros-args --log-level info --ros-args --params-file /tmp/tmpj9etmiq7 -r /tf:=tf -r /tf_static:=tf_static -r /cmd_vel:=/cmd_vel_nav'].
+[planner_server-4] [INFO] [1797012731.913168663] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-4] Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+[planner_server-4]          at line 127 in ./src/class_loader.cpp
+[planner_server-4] terminate called without an active exception
+[ERROR] [planner_server-4]: process has died [pid 29088, exit code -6, cmd '~/wheeltec_ros2/install/nav2_planner/lib/nav2_planner/planner_server --ros-args --log-level info --ros-args -r __node:=planner_server --params-file /tmp/tmp977amrsb -r /tf:=tf -r /tf_static:=tf_static -r /cmd_vel:=/cmd_vel_nav'].

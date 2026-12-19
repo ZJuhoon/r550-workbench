@@ -1,0 +1,4 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-02-21-17-995676-wheeltec-35976
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ekf_node-1]: process started with pid [36024]
+[ekf_node-1] Failed to meet update rate! Took 0.32884571699999998184seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.

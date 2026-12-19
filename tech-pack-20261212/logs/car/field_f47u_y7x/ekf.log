@@ -1,0 +1,7 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-01-42-11-811496-wheeltec-25172
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ekf_node-1]: process started with pid [25226]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [ekf_node-1]: sending signal 'SIGINT' to process[ekf_node-1]
+[ekf_node-1] [INFO] [1797011237.618782782] [rclcpp]: signal_handler(signum=2)
+[ERROR] [ekf_node-1]: process has died [pid 25226, exit code -2, cmd '/opt/ros/humble/lib/robot_localization/ekf_node --ros-args -r __node:=ekf_filter_node --params-file ~/wheeltec_ros2/install/turn_on_wheeltec_robot/share/turn_on_wheeltec_robot/config/ekf.yaml -r /odometry/filtered:=odom_combined'].

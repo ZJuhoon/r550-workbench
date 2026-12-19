@@ -1,0 +1,12 @@
+[INFO] [1797010817.470316227] [lifecycle_manager_localization]: Creating
+[INFO] [1797010817.519551978] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1797010817.567496561] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1797010817.567743519] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1797010818.062363699] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1797010818.273645931] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1797010818.414088918] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1797010818.414296085] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1797010818.554103529] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1797010818.554320154] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1797010818.554400988] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1797010897.973560143] [rclcpp]: signal_handler(signum=2)

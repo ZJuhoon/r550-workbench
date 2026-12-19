@@ -77,3 +77,28 @@ config is localhost and stays.
   additions above; it does not try to merge every revision.
 - The 2.5 GB archive still contains whatever was not removed at collection time — treat it as
   internal, not as a publishable artefact.
+
+---
+
+## 2026-12-20 additions — engineering notes, handover documents, YOLO report, patches
+
+Sources: `default-workspace/r550/tech-pack-20261212/` and the R550 outputs folder in
+`Documents/Codex/2026-12-10/zhe/outputs/`. Files added under `tech-pack-20261212/`,
+`handover/`, `yolo/training-report.md` and `patches/`.
+
+| Region | What was changed |
+|---|---|
+| `tech-pack-20261212/**` (145 of 239 text files) | `/home/wheeltec` → `~` in logs, params, scripts and docs |
+| `tech-pack-20261212/logs/car/r550_field_logs20.tar.gz` | dropped — duplicate of the unpacked logs; it was a binary archive that could not be pattern-scanned |
+| `handover/R550-七类权重上线与相机栈修复方案.md` | hotspot/LAN IPv4 addresses → `<ip>`; hotspot SSID → `<hotspot-ssid>`; hotspot profile → `<hotspot-profile>`; SSH key paths → `<ssh-private-key>` / `<known-hosts-file>` |
+| `handover/R550-导航与视觉交接文档.md` | LAN IPv4 addresses → `<ip>` / `<ip>:22`; Windows project path → `<project-root>`; `/home/wheeltec` → `~` |
+| `handover/R550-云端同步交接.md` | public domain → `example.com`; server IPv4 → `<server-ip>` |
+
+Kept but noted: the two voice scripts reference a local key **file name**
+(`~/.ssh/id_r550_ed25519`); no key material is present anywhere in the repository. Account names
+like `wheeltec` are the vendor's default robot user, not a person. The `docs/` soft-copyright
+package and `workbench/` were not modified by this round.
+
+Not added: dataset photographs (venue images), model weights (`.pt`/`.onnx`), run captures,
+`R550-control` / `R550-control-080` snapshots (superseded by `tech-pack` code), and the
+`R550-*.tar.gz` full-search archives.

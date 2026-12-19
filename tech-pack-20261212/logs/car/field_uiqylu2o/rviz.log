@@ -1,0 +1,5 @@
+[INFO] [1797003807.935191644] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1797003807.938341809] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[INFO] [1797003813.185330657] [rviz2]: Stereo is NOT SUPPORTED
+[INFO] [1797003815.858616493] [rviz2]: Trying to create a map of size 699 x 495 using 1 swatches
+[INFO] [1797004151.398926630] [rclcpp]: signal_handler(signum=2)

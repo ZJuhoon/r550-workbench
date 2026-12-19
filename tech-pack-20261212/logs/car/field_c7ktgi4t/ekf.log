@@ -1,0 +1,11 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-11-21-16-27-578477-wheeltec-9344
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ekf_node-1]: process started with pid [9426]
+[ekf_node-1] Failed to meet update rate! Took 0.05029719099999999804seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[ekf_node-1] Failed to meet update rate! Took 0.12914854900000000137seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[ekf_node-1] Failed to meet update rate! Took 0.054254629999999998136seconds. Try decreasing the rate, limiting sensor output frequency, or limiting the number of sensors.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [ekf_node-1]: sending signal 'SIGINT' to process[ekf_node-1]
+[ekf_node-1] [INFO] [1796995855.241235362] [rclcpp]: signal_handler(signum=2)
+[ekf_node-1] [INFO] [1796995855.258852361] [rclcpp]: signal_handler(signum=2)
+[INFO] [ekf_node-1]: process has finished cleanly [pid 9426]

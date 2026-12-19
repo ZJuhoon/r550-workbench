@@ -1,0 +1,2 @@
+[INFO] [1796994989.259021622] [r550_depth_obstacle_filter]: depth obstacle filter: /camera/depth/points / /camera/depth_registered/points -> /r550/depth_obstacles in base_footprint
+[WARN] [1796994990.293388187] [r550_depth_obstacle_filter]: depth transform camera_depth_optical_frame -> base_footprint unavailable: Could not find a connection between 'base_footprint' and 'camera_depth_optical_frame' because they are not part of the same tree.Tf has two or more unconnected trees.

@@ -1,0 +1,11 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-11-20-08-184867-wheeltec-6745
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [wheeltec_robot_node-1]: process started with pid [6795]
+[wheeltec_robot_node-1] [INFO] [1797045609.245589925] [wheeltec_robot]: wheeltec_robot Data ready
+[wheeltec_robot_node-1] [INFO] [1797045609.251313580] [wheeltec_robot]: wheeltec_robot serial port opened
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [wheeltec_robot_node-1]: sending signal 'SIGINT' to process[wheeltec_robot_node-1]
+[wheeltec_robot_node-1] [INFO] [1797046517.851690309] [rclcpp]: signal_handler(signum=2)
+[wheeltec_robot_node-1] [INFO] [1797046517.858848423] [wheeltec_robot]: Shutting down
+[wheeltec_robot_node-1] [INFO] [1797046517.860885450] [rclcpp]: signal_handler(signum=2)
+[INFO] [wheeltec_robot_node-1]: process has finished cleanly [pid 6795]

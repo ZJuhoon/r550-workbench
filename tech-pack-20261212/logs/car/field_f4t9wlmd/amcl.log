@@ -1,0 +1,15 @@
+[INFO] [1796998137.728406263] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1796998137.742290497] [amcl]: Creating
+[INFO] [1796998140.641845035] [amcl]: Configuring
+[INFO] [1796998140.642319159] [amcl]: initTransforms
+[INFO] [1796998140.791874168] [amcl]: initPubSub
+[INFO] [1796998140.832431918] [amcl]: Subscribed to map topic.
+[INFO] [1796998140.876836985] [amcl]: Received a 699 X 495 map @ 0.050 m/pix
+[INFO] [1796998141.012406177] [amcl]: Activating
+[INFO] [1796998141.012716467] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1796998144.109437683] [amcl]: initialPoseReceived
+[INFO] [1796998144.110097805] [amcl]: Setting pose (1796998144.110087): 0.122 1.314 1.808
+[INFO] [1796998144.159689936] [amcl]: createLaserObject

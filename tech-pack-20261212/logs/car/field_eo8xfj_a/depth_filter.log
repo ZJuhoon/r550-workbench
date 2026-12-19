@@ -1,0 +1,4 @@
+[INFO] [1796995903.260479473] [r550_depth_obstacle_filter]: depth obstacle filter: /camera/depth/points / /camera/depth_registered/points -> /r550/depth_obstacles in base_footprint
+[WARN] [1796995903.480138476] [r550_depth_obstacle_filter]: depth transform camera_depth_optical_frame -> base_footprint unavailable: "base_footprint" passed to lookupTransform argument target_frame does not exist. 
+The following exception was never retrieved: cannot use Destroyable because destruction was requested
+The following exception was never retrieved: cannot use Destroyable because destruction was requested

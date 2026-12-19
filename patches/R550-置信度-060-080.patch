@@ -1,0 +1,215 @@
+--- a/competition_target_guard.py
++++ b/competition_target_guard.py
+@@ -3,7 +3,7 @@
+ 
+ The seven competition objects use ``competition_postprocess``. This module
+ guards the remaining workbench targets (chair, table, bottle, phone, remote,
+-TV and person) where a generic confidence threshold can latch onto the floor,
++mouse, TV and person) where a generic confidence threshold can latch onto the floor,
+ walls or other broad low-texture regions.
+ """
+ 
+@@ -53,6 +53,7 @@
+ 
+ 
+ TARGET_CONFIGS: dict[str, TargetGuardConfig] = {
++    "mouse": TargetGuardConfig(minimum_confidence=0.60),
+     "bottle": TargetGuardConfig(
+         minimum_confidence=0.55,
+         minimum_height_fraction=0.10,
+--- a/competition_postprocess.py
++++ b/competition_postprocess.py
+@@ -12,7 +12,7 @@
+ import math
+ import time
+ from dataclasses import dataclass, field
+-from typing import Any, Iterable
++from typing import Any, Callable, Iterable
+ 
+ import cv2
+ import numpy as np
+@@ -285,6 +285,8 @@
+     image_path: str,
+     predictions_by_variant: dict[str, list[dict[str, Any]]],
+     image: np.ndarray | None = None,
++    *,
++    minimum_confidence_for_class: Callable[[str], float] | None = None,
+ ) -> TargetDecision:
+     if target not in PROFILES:
+         raise ValueError(f"Unsupported target: {target}")
+@@ -296,11 +298,18 @@
+     profile = PROFILES[target]
+     evidence: list[TargetEvidence] = []
+     variants: set[str] = set()
++    target_threshold = (
++        minimum_confidence_for_class(target) if minimum_confidence_for_class else 0.0
++    )
+ 
+     for variant, predictions in predictions_by_variant.items():
+         for prediction in predictions:
+             class_name = str(prediction["class"])
+             confidence = float(prediction["confidence"])
++            if minimum_confidence_for_class is not None and confidence < max(
++                target_threshold, minimum_confidence_for_class(class_name)
++            ):
++                continue
+             box = tuple(float(value) for value in prediction["box"])
+             if (
+                 class_name == "dining table"
+--- a/competition_live.py
++++ b/competition_live.py
+@@ -5,7 +5,7 @@
+ 
+ import time
+ from dataclasses import dataclass, field
+-from typing import Any
++from typing import Any, Callable
+ 
+ import numpy as np
+ 
+@@ -58,7 +58,7 @@
+     predictions = [
+         {
+             "class": names[int(class_id)],
+-            "confidence": round(float(confidence), 6),
++            "confidence": float(confidence),
+             "box": [round(float(value), 2) for value in box],
+         }
+         for box, class_id, confidence in zip(
+@@ -76,6 +76,8 @@
+     image_path: str,
+     target: str,
+     conf: float = 0.01,
++    *,
++    minimum_confidence_for_class: Callable[[str], float] | None = None,
+ ) -> LiveDecision:
+     """Run two fast views, then escalate only if the target is not accepted."""
+     predictions: dict[str, list[dict[str, Any]]] = {}
+@@ -93,6 +95,7 @@
+         image_path,
+         predictions,
+         image=image,
++        minimum_confidence_for_class=minimum_confidence_for_class,
+     )
+     if decision.accepted:
+         return LiveDecision(
+@@ -116,6 +119,7 @@
+         image_path,
+         predictions,
+         image=image,
++        minimum_confidence_for_class=minimum_confidence_for_class,
+     )
+     return LiveDecision(
+         target=target,
+--- a/r550_workbench.py
++++ b/r550_workbench.py
+@@ -125,7 +125,17 @@
+     "人": "person",
+     "键盘": "keyboard",
+     "剪刀": "scissors",
++    "鼠标": "mouse",
+ }
++
++LOW_CONFIDENCE_CLASSES = frozenset(
++    {"book", "orange", "banana", "apple", "keyboard", "scissors", "mouse"}
++)
++
++
++def detection_confidence_threshold(label: str) -> float:
++    return 0.60 if label in LOW_CONFIDENCE_CLASSES else 0.80
++
+ 
+ MEASURES = {
+     "苹果": "一个",
+@@ -684,6 +694,7 @@
+             image=frame,
+             image_path="live_frame",
+             target=target,
++            minimum_confidence_for_class=detection_confidence_threshold,
+         )
+         vote = self.voter.update(
+             target=target,
+@@ -910,16 +921,19 @@
+                         boxes.conf.tolist(),
+                     ):
+                         name = names[int(cls)]
++                        confidence = float(confidence)
++                        if confidence < detection_confidence_threshold(name):
++                            continue
+                         if (
+                             name == "dining table"
+-                            and float(confidence) < 0.90
++                            and confidence < 0.90
+                             and is_floor_like_table(frame, coords)
+                         ):
+                             continue
+                         x1, y1, x2, y2 = (int(value) for value in coords)
+                         item = {
+                             "name": name,
+-                            "confidence": float(confidence),
++                            "confidence": confidence,
+                             "box": (x1, y1, x2, y2),
+                         }
+                         if name in ("dining table", "chair", "person"):
+@@ -927,13 +941,13 @@
+                                 frame,
+                                 name,
+                                 coords,
+-                                float(confidence),
++                                confidence,
+                             )
+                             if not guard.accepted:
+                                 continue
+                         detections.append(item)
+-                        if name in OBJECTS.values() and float(confidence) >= 0.55:
+-                            self.recent_target[name] = (time.monotonic(), float(confidence))
++                        if name in OBJECTS.values():
++                            self.recent_target[name] = (time.monotonic(), confidence)
+ 
+                 with self.lock:
+                     target = self.target
+@@ -1113,28 +1127,27 @@
+                         boxes.conf.tolist(),
+                     ):
+                         name = names[int(cls)]
++                        confidence = float(confidence)
++                        if confidence < detection_confidence_threshold(name):
++                            continue
+                         x1, y1, x2, y2 = (int(value) for value in coords)
+                         item = {
+                             "name": name,
+-                            "confidence": float(confidence),
++                            "confidence": confidence,
+                             "box": (x1, y1, x2, y2),
+                         }
+                         detections.append(item)
+-                        if name in OBJECTS.values() and float(confidence) >= 0.55:
++                        if name in OBJECTS.values():
+                             with self.lock:
+                                 self.recent_target[name] = (
+                                     time.monotonic(),
+-                                    float(confidence),
++                                    confidence,
+                                 )
+                 if target in COMPETITION_CLASSES:
+                     self._competition_confirm(model, frame, target)
+                 else:
+                     target_item = max(
+-                        (
+-                            item
+-                            for item in detections
+-                            if item["name"] == target and item["confidence"] >= 0.70
+-                        ),
++                        (item for item in detections if item["name"] == target),
+                         key=lambda item: item["confidence"],
+                         default=None,
+                     )
+@@ -2045,7 +2058,7 @@
+         support = QLabel(
+             "任务：寻物、四房间巡航（可加“返回出口”）\n"
+             "房间：客厅、卧室、书房、餐厅\n"
+-            "物品：苹果、书、橙子、杯子、香蕉、键盘、剪刀、瓶子、手机、遥控器、椅子、桌子、电视、人"
++            "物品：苹果、书、橙子、杯子、香蕉、键盘、剪刀、鼠标、瓶子、手机、遥控器、椅子、桌子、电视、人"
+         )
+         support.setObjectName("muted")
+         support.setWordWrap(True)

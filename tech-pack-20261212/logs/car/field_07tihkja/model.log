@@ -1,0 +1,41 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-01-17-34-430025-wheeltec-11890
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [11960]
+[INFO] [static_transform_publisher-2]: process started with pid [11962]
+[INFO] [static_transform_publisher-3]: process started with pid [11964]
+[INFO] [static_transform_publisher-4]: process started with pid [11966]
+[static_transform_publisher-2] [INFO] [1797009456.476316236] [base_to_link]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_footprint' to 'base_link'
+[static_transform_publisher-3] [INFO] [1797009456.502287630] [base_to_gyro]: Spinning until stopped - publishing transform
+[static_transform_publisher-3] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-3] from 'base_footprint' to 'gyro_link'
+[static_transform_publisher-4] [INFO] [1797009456.565756599] [base_to_laser]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.031630', '0.000090', '0.095020')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_footprint' to 'laser'
+[robot_state_publisher-1] [WARN] [1797009456.833690993] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-1] [INFO] [1797009456.834491592] [robot_state_publisher_mini_mec]: got segment base_link
+[robot_state_publisher-1] [INFO] [1797009456.834808041] [robot_state_publisher_mini_mec]: got segment camera_link
+[robot_state_publisher-1] [INFO] [1797009456.834870497] [robot_state_publisher_mini_mec]: got segment controller_link
+[robot_state_publisher-1] [INFO] [1797009456.834910538] [robot_state_publisher_mini_mec]: got segment laser_link
+[robot_state_publisher-1] [INFO] [1797009456.834947036] [robot_state_publisher_mini_mec]: got segment lb_wheel_link
+[robot_state_publisher-1] [INFO] [1797009456.834983119] [robot_state_publisher_mini_mec]: got segment lf_wheel_link
+[robot_state_publisher-1] [INFO] [1797009456.835019534] [robot_state_publisher_mini_mec]: got segment rb_wheel_link
+[robot_state_publisher-1] [INFO] [1797009456.835053741] [robot_state_publisher_mini_mec]: got segment rf_wheel_link
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [static_transform_publisher-4]: sending signal 'SIGINT' to process[static_transform_publisher-4]
+[INFO] [static_transform_publisher-3]: sending signal 'SIGINT' to process[static_transform_publisher-3]
+[INFO] [static_transform_publisher-2]: sending signal 'SIGINT' to process[static_transform_publisher-2]
+[ERROR] [static_transform_publisher-4]: process has died [pid 11966, exit code -2, cmd '/opt/ros/humble/lib/tf2_ros/static_transform_publisher --x 0.03163 --y 9e-05 --z 0.09502 --roll 0 --pitch 0 --yaw 0 --frame-id base_footprint --child-frame-id laser --ros-args -r __node:=base_to_laser'].
+[INFO] [robot_state_publisher-1]: sending signal 'SIGINT' to process[robot_state_publisher-1]
+[static_transform_publisher-4] [INFO] [1797010347.690065667] [rclcpp]: signal_handler(signum=2)
+[ERROR] [static_transform_publisher-3]: process has died [pid 11964, exit code -2, cmd '/opt/ros/humble/lib/tf2_ros/static_transform_publisher --x 0.0 --y 0.0 --z 0.0 --roll 0 --pitch 0 --yaw 0 --frame-id base_footprint --child-frame-id gyro_link --ros-args -r __node:=base_to_gyro'].
+[static_transform_publisher-3] [INFO] [1797010347.690291082] [rclcpp]: signal_handler(signum=2)
+[static_transform_publisher-2] [INFO] [1797010347.690474664] [rclcpp]: signal_handler(signum=2)
+[robot_state_publisher-1] [INFO] [1797010347.690633663] [rclcpp]: signal_handler(signum=2)
+[ERROR] [static_transform_publisher-2]: process has died [pid 11962, exit code -2, cmd '/opt/ros/humble/lib/tf2_ros/static_transform_publisher --x 0.0 --y 0.0 --z 0.0 --roll 0 --pitch 0 --yaw 0 --frame-id base_footprint --child-frame-id base_link --ros-args -r __node:=base_to_link'].
+[robot_state_publisher-1] [INFO] [1797010347.820818461] [rclcpp]: signal_handler(signum=2)
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 11960]

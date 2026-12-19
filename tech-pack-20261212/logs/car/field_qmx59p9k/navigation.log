@@ -1,0 +1,391 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-02-21-25-740825-wheeltec-36136
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [collision_monitor-1]: process started with pid [36137]
+[INFO] [controller_server-2]: process started with pid [36139]
+[INFO] [smoother_server-3]: process started with pid [36141]
+[INFO] [planner_server-4]: process started with pid [36143]
+[INFO] [behavior_server-5]: process started with pid [36145]
+[INFO] [bt_navigator-6]: process started with pid [36147]
+[INFO] [waypoint_follower-7]: process started with pid [36149]
+[INFO] [lifecycle_manager-8]: process started with pid [36151]
+[collision_monitor-1] [INFO] [1797013290.610383343] [collision_monitor]: 
+[collision_monitor-1] 	collision_monitor lifecycle node launched. 
+[collision_monitor-1] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1797013291.880228188] [planner_server]: 
+[planner_server-4] 	planner_server lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1797013291.933074518] [lifecycle_manager_navigation]: Creating
+[planner_server-4] [INFO] [1797013292.028689471] [planner_server]: Creating
+[smoother_server-3] [INFO] [1797013292.178048795] [smoother_server]: 
+[smoother_server-3] 	smoother_server lifecycle node launched. 
+[smoother_server-3] 	Waiting on external lifecycle transitions to activate
+[smoother_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1797013292.255886373] [controller_server]: 
+[controller_server-2] 	controller_server lifecycle node launched. 
+[waypoint_follower-7] [INFO] [1797013292.313490203] [waypoint_follower]: 
+[waypoint_follower-7] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-7] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-7] [INFO] [1797013292.345836451] [waypoint_follower]: Creating
+[lifecycle_manager-8] [INFO] [1797013292.349468409] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[smoother_server-3] [INFO] [1797013292.366222700] [smoother_server]: Creating smoother server
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-6] [INFO] [1797013292.537678397] [bt_navigator]: 
+[bt_navigator-6] 	bt_navigator lifecycle node launched. 
+[bt_navigator-6] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-6] [INFO] [1797013292.538328272] [bt_navigator]: Creating
+[controller_server-2] [INFO] [1797013293.240678060] [controller_server]: Creating controller server
+[behavior_server-5] [INFO] [1797013293.726074360] [behavior_server]: 
+[behavior_server-5] 	behavior_server lifecycle node launched. 
+[behavior_server-5] 	Waiting on external lifecycle transitions to activate
+[behavior_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1797013294.353563440] [global_costmap.global_costmap]: 
+[planner_server-4] 	global_costmap lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1797013294.411742894] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1797013294.602711047] [lifecycle_manager_navigation]: Waiting for service collision_monitor/get_state...
+[lifecycle_manager-8] [INFO] [1797013296.603908722] [lifecycle_manager_navigation]: Waiting for service collision_monitor/get_state...
+[controller_server-2] [INFO] [1797013297.739980498] [local_costmap.local_costmap]: 
+[controller_server-2] 	local_costmap lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1797013297.768357412] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1797013298.604721710] [lifecycle_manager_navigation]: Waiting for service collision_monitor/get_state...
+[lifecycle_manager-8] [INFO] [1797013299.163514114] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1797013299.164394906] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-1] [INFO] [1797013299.166052948] [collision_monitor]: Configuring
+[collision_monitor-1] [INFO] [1797013299.307525767] [collision_monitor]: [StopZone]: Creating Polygon
+[collision_monitor-1] [INFO] [1797013299.357657095] [collision_monitor]: [SlowZone]: Creating Polygon
+[collision_monitor-1] [INFO] [1797013299.395461133] [collision_monitor]: [scan]: Creating Scan
+[collision_monitor-1] [INFO] [1797013299.431233421] [collision_monitor]: [depth_obstacles]: Creating PointCloud
+[lifecycle_manager-8] [INFO] [1797013299.493203457] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-2] [INFO] [1797013299.498044290] [controller_server]: Configuring controller interface
+[controller_server-2] [INFO] [1797013299.503541372] [controller_server]: getting goal checker plugins..
+[controller_server-2] [INFO] [1797013299.503789497] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-2] [INFO] [1797013299.504085414] [local_costmap.local_costmap]: Configuring
+[controller_server-2] [INFO] [1797013299.592824197] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[controller_server-2] [INFO] [1797013299.626968402] [local_costmap.local_costmap]: Subscribed to Topics: scan depth_obstacles
+[controller_server-2] [INFO] [1797013299.807807217] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-2] [INFO] [1797013299.808069676] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-2] [INFO] [1797013299.822639091] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-2] [INFO] [1797013299.951151911] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-2] [INFO] [1797013299.959339786] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-2] [INFO] [1797013299.964089077] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-2] [INFO] [1797013300.024585571] [controller_server]: Created controller : FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1797013300.044386777] [controller_server]: Created internal controller for rotation shimming: FollowPath of type nav2_mppi_controller::MPPIController
+[controller_server-2] [INFO] [1797013300.062807775] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-2] [INFO] [1797013300.097979063] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-2] [INFO] [1797013300.098245688] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-2] [INFO] [1797013300.123685727] [controller_server]: ObstaclesCritic instantiated with 1 power and 30.000000 / 1.500000 weights. Critic will collision check based on footprint cost.
+[controller_server-2] [INFO] [1797013300.123884727] [controller_server]: Critic loaded : mppi::critics::ObstaclesCritic
+[controller_server-2] [INFO] [1797013300.134656434] [controller_server]: GoalCritic instantiated with 1 power and 15.000000 weight.
+[controller_server-2] [INFO] [1797013300.135133309] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-2] [INFO] [1797013300.150544724] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-2] [INFO] [1797013300.150741057] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-2] [INFO] [1797013300.186375012] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 25.000000 weight
+[controller_server-2] [INFO] [1797013300.186578304] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-2] [INFO] [1797013300.202862052] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-2] [INFO] [1797013300.213999176] [controller_server]: PathAngleCritic instantiated with 1 power and 4.000000 weight. Reversing not allowed.
+[controller_server-2] [INFO] [1797013300.214207801] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-2] [INFO] [1797013300.223848050] [controller_server]: PreferForwardCritic instantiated with 1 power and 1.500000 weight.
+[controller_server-2] [INFO] [1797013300.224023883] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-2] [INFO] [1797013300.225451133] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1797013300.291653959] [MPPIController]: Configured MPPI Controller: FollowPath
+[controller_server-2] [INFO] [1797013300.330204247] [controller_server]: Created controller : CruisePath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1797013300.345990787] [controller_server]: Created internal controller for rotation shimming: CruisePath of type nav2_mppi_controller::MPPIController
+[controller_server-2] [INFO] [1797013300.394305699] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-2] [INFO] [1797013300.416594446] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-2] [INFO] [1797013300.416851238] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-2] [INFO] [1797013300.445097610] [controller_server]: ObstaclesCritic instantiated with 1 power and 30.000000 / 1.500000 weights. Critic will collision check based on footprint cost.
+[controller_server-2] [INFO] [1797013300.445350568] [controller_server]: Critic loaded : mppi::critics::ObstaclesCritic
+[controller_server-2] [INFO] [1797013300.460999400] [controller_server]: GoalCritic instantiated with 1 power and 15.000000 weight.
+[controller_server-2] [INFO] [1797013300.461178900] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-2] [INFO] [1797013300.477189190] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-2] [INFO] [1797013300.477393440] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-2] [INFO] [1797013300.503879437] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 25.000000 weight
+[controller_server-2] [INFO] [1797013300.504647146] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-2] [INFO] [1797013300.515007644] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-2] [INFO] [1797013300.529411268] [controller_server]: PathAngleCritic instantiated with 1 power and 4.000000 weight. Reversing not allowed.
+[controller_server-2] [INFO] [1797013300.529600018] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-2] [INFO] [1797013300.540663600] [controller_server]: PreferForwardCritic instantiated with 1 power and 1.500000 weight.
+[controller_server-2] [INFO] [1797013300.540840517] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-2] [INFO] [1797013300.542180975] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1797013300.590948845] [MPPIController]: Configured MPPI Controller: CruisePath
+[controller_server-2] [INFO] [1797013300.591072470] [controller_server]: Controller Server has FollowPath CruisePath  controllers available.
+[lifecycle_manager-8] [INFO] [1797013300.710573249] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-3] [INFO] [1797013300.717482082] [smoother_server]: Configuring smoother server
+[smoother_server-3] [INFO] [1797013300.898456188] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-3] [INFO] [1797013300.913808436] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-8] [INFO] [1797013301.034710215] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-4] [INFO] [1797013301.037330090] [planner_server]: Configuring
+[planner_server-4] [INFO] [1797013301.037592965] [global_costmap.global_costmap]: Configuring
+[planner_server-4] [INFO] [1797013301.143045078] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-4] [INFO] [1797013301.174623117] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-4] [INFO] [1797013301.193986781] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-4] [INFO] [1797013301.194125906] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-4] [INFO] [1797013301.209437446] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-4] [INFO] [1797013301.212301112] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 699 X 495 at 0.050000 m/pix
+[planner_server-4] [INFO] [1797013301.300128478] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-4] [INFO] [1797013301.300374186] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-4] [INFO] [1797013301.316322268] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-4] [INFO] [1797013301.441383504] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-4] [INFO] [1797013301.441554379] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1797013301.450129545] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-8] [INFO] [1797013301.592385154] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-5] [INFO] [1797013301.596176279] [behavior_server]: Configuring
+[behavior_server-5] [INFO] [1797013301.749052345] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-5] [INFO] [1797013301.760137094] [behavior_server]: Configuring spin
+[behavior_server-5] [INFO] [1797013301.894015538] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-5] [INFO] [1797013301.901675745] [behavior_server]: Configuring wait
+[lifecycle_manager-8] [INFO] [1797013301.991812444] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1797013301.993336152] [bt_navigator]: Configuring
+[lifecycle_manager-8] [INFO] [1797013302.955478750] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-7] [INFO] [1797013302.956912875] [waypoint_follower]: Configuring
+[waypoint_follower-7] [INFO] [1797013303.183474973] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-8] [INFO] [1797013303.188816348] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-1] [INFO] [1797013303.190123806] [collision_monitor]: Activating
+[collision_monitor-1] [INFO] [1797013303.190550389] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797013303.334360289] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-8] [INFO] [1797013303.334643622] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-2] [INFO] [1797013303.336321247] [controller_server]: Activating
+[controller_server-2] [INFO] [1797013303.336537288] [local_costmap.local_costmap]: Activating
+[controller_server-2] [INFO] [1797013303.336626247] [local_costmap.local_costmap]: Checking transform
+[controller_server-2] [INFO] [1797013303.337131538] [local_costmap.local_costmap]: start
+[controller_server-2] [INFO] [1797013303.564883803] [controller_server]: Activating controller: CruisePath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [WARN] [1797013303.565475969] [controller_server]: Parameter controller_server.verbose not found
+[controller_server-2] [INFO] [1797013303.570183844] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1797013303.573871052] [MPPIController]: Activated MPPI Controller: CruisePath
+[controller_server-2] [INFO] [1797013303.574049010] [controller_server]: Activating controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1797013303.574295010] [MPPIController]: Activated MPPI Controller: FollowPath
+[controller_server-2] [INFO] [1797013303.574403677] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797013303.708388202] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797013303.708582244] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-3] [INFO] [1797013303.710820119] [smoother_server]: Activating
+[smoother_server-3] [INFO] [1797013303.711016118] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797013303.865239683] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797013303.865405558] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-4] [INFO] [1797013303.866590933] [planner_server]: Activating
+[planner_server-4] [INFO] [1797013303.866775100] [global_costmap.global_costmap]: Activating
+[planner_server-4] [INFO] [1797013303.866838683] [global_costmap.global_costmap]: Checking transform
+[planner_server-4] [INFO] [1797013303.867339391] [global_costmap.global_costmap]: start
+[planner_server-4] [INFO] [1797013304.756451156] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser' at time 1797013304.441 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797013304.767974155] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1797013304.441 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797013304.852590644] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1797013304.541 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-4] [INFO] [1797013304.928064093] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1797013305.152474356] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797013306.716296233] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797013306.716509275] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-5] [INFO] [1797013306.735534439] [behavior_server]: Activating
+[behavior_server-5] [INFO] [1797013306.735689022] [behavior_server]: Activating spin
+[behavior_server-5] [INFO] [1797013306.735755856] [behavior_server]: Activating wait
+[behavior_server-5] [INFO] [1797013306.735827981] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797013307.001920153] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-8] [INFO] [1797013307.002134195] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1797013307.004180070] [bt_navigator]: Activating
+[bt_navigator-6] [INFO] [1797013308.665884376] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797013308.812372396] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-8] [INFO] [1797013308.812578230] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-7] [INFO] [1797013308.814343229] [waypoint_follower]: Activating
+[waypoint_follower-7] [INFO] [1797013308.814581521] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1797013308.997776744] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-8] [INFO] [1797013308.999980452] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1797013309.000104244] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[controller_server-2] [INFO] [1797013378.462134082] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1797013378.155 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[bt_navigator-6] [INFO] [1797013381.345016576] [bt_navigator]: Begin navigating from current location (0.12, 1.32) to (0.00, 1.80)
+[controller_server-2] [INFO] [1797013381.409833670] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [WARN] [1797013381.410256920] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-2] [INFO] [1797013381.416408292] [controller_server]: Optimizer reset
+[collision_monitor-1] [INFO] [1797013381.539129107] [collision_monitor]: Robot to stop due to StopZone polygon
+[controller_server-2] [INFO] [1797013382.512382382] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013383.512419723] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013384.512903684] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013385.610824800] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013386.610620752] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013387.711097941] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013388.711705301] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013389.711177282] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013390.814202537] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013391.812388552] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013392.911433716] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013393.910639263] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013395.010849584] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013396.010633913] [controller_server]: Passing new path to controller.
+[planner_server-4] [WARN] [1797013396.988321625] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013396.993232664] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013396.996218121] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-4] [INFO] [1797013397.037800431] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-2] [INFO] [1797013397.117145595] [controller_server]: Passing new path to controller.
+[controller_server-2] [ERROR] [1797013397.117993261] [controller_server]: Invalid path, Path is empty.
+[controller_server-2] [WARN] [1797013397.118677303] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-2] [INFO] [1797013397.149131411] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[controller_server-2] [INFO] [1797013397.155472282] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [ERROR] [1797013397.164533486] [controller_server]: Invalid path, Path is empty.
+[controller_server-2] [WARN] [1797013397.165396235] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[controller_server-2] [INFO] [1797013397.189233264] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-4] [INFO] [1797013397.191010971] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-4] [WARN] [1797013397.905555950] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013397.905812075] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013397.905913325] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-4] [INFO] [1797013397.925701855] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-4] [WARN] [1797013398.912856346] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013398.914640886] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013398.914794178] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1797013398.940934247] [behavior_server]: Running wait
+[behavior_server-5] [INFO] [1797013399.942644016] [behavior_server]: wait completed successfully
+[planner_server-4] [WARN] [1797013399.990861531] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013399.992314530] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013399.992482280] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-4] [INFO] [1797013400.012150936] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-4] [WARN] [1797013400.905149138] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013400.908059261] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013400.911128134] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1797013400.940235701] [behavior_server]: Running wait
+[behavior_server-5] [INFO] [1797013405.948672341] [behavior_server]: wait completed successfully
+[planner_server-4] [WARN] [1797013405.992711107] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013405.993703064] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013405.993801439] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-4] [INFO] [1797013406.011578929] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-4] [WARN] [1797013406.921112515] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013406.921328015] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013406.921404765] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1797013406.942079628] [behavior_server]: Running wait
+[behavior_server-5] [INFO] [1797013407.944630906] [behavior_server]: wait completed successfully
+[planner_server-4] [WARN] [1797013407.995116959] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013407.997274999] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013407.997380874] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[planner_server-4] [INFO] [1797013408.020251860] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-4] [WARN] [1797013408.919369612] [planner_server]: GridBased: failed to create plan with tolerance 0.00.
+[planner_server-4] [WARN] [1797013408.922916693] [planner_server]: Planning algorithm GridBased failed to generate a valid path to (0.00, 1.80)
+[planner_server-4] [WARN] [1797013408.928852357] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[controller_server-2] [INFO] [1797013408.966160751] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[planner_server-4] [INFO] [1797013408.968081166] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[planner_server-4] [WARN] [1797013409.912068888] [planner_server]: Planner loop missed its desired rate of 2.0000 Hz. Current loop rate is 1.0638 Hz
+[controller_server-2] [INFO] [1797013409.947476324] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797013409.951536905] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1797013411.057608441] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013412.157145391] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013413.150861069] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013414.250888802] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013415.251441342] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013416.250838213] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013417.351200390] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013418.350946460] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013419.354357356] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013420.450890605] [controller_server]: Passing new path to controller.
+[bt_navigator-6] [INFO] [1797013421.366395426] [bt_navigator]: Goal canceled
+[bt_navigator-6] [WARN] [1797013421.366672634] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-2] [INFO] [1797013421.450940204] [controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-2] [WARN] [1797013421.451891537] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-2] [INFO] [1797013442.602402920] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1797013442.289 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-4] [INFO] [1797013442.608367957] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser' at time 1797013442.289 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [INFO] [1797013442.836193623] [local_costmap.local_costmap]: Message Filter dropping message: frame 'base_footprint' at time 1797013442.355 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-4] [WARN] [1797013602.923772347] [planner_server]: No planners specified in action call. Server will use only plugin GridBased  in server. This warning will appear once.
+[bt_navigator-6] [INFO] [1797013606.182841951] [bt_navigator]: Begin navigating from current location (0.12, 1.33) to (-0.04, 1.81)
+[controller_server-2] [INFO] [1797013606.215077743] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797013606.217779281] [controller_server]: Optimizer reset
+[collision_monitor-1] [INFO] [1797013606.282125282] [collision_monitor]: Robot to slowdown for 85.000000 percents due to SlowZone polygon
+[bt_navigator-6] [INFO] [1797013630.490427768] [bt_navigator]: Goal canceled
+[bt_navigator-6] [WARN] [1797013630.490639517] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-2] [INFO] [1797013630.517501773] [controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-2] [WARN] [1797013630.517734022] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[collision_monitor-1] [INFO] [1797013630.631526245] [collision_monitor]: Robot to continue normal operation
+[planner_server-4] [INFO] [1797013742.322695359] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser' at time 1797013741.948 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[bt_navigator-6] [INFO] [1797013824.193053572] [bt_navigator]: Begin navigating from current location (0.12, 1.33) to (0.00, 1.80)
+[controller_server-2] [INFO] [1797013824.218059069] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797013824.225365389] [controller_server]: Optimizer reset
+[collision_monitor-1] [INFO] [1797013824.295787889] [collision_monitor]: Robot to slowdown for 85.000000 percents due to SlowZone polygon
+[controller_server-2] [INFO] [1797013825.324083522] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013826.324625827] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013827.423479705] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013828.423485674] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013829.524968169] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013830.524001511] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013831.623583046] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013832.623502216] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013833.623485467] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013834.724324660] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013835.723478284] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013836.734392885] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013837.723506899] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013838.823513377] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013839.824630782] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013840.928691999] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013841.926724989] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013842.925227185] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013844.023514365] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013845.024502219] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013846.124930349] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013847.124144661] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013848.123494638] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013849.224164178] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013850.223892776] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013851.325410727] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013852.327142484] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013853.323494540] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013854.423738280] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013855.423548368] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013856.423795662] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013857.429942569] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013858.526010683] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013859.523776685] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013860.524313554] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013861.624070615] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1797013862.623510900] [controller_server]: Passing new path to controller.
+[bt_navigator-6] [INFO] [1797013863.278512068] [bt_navigator]: Goal canceled
+[bt_navigator-6] [WARN] [1797013863.285244472] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-2] [INFO] [1797013863.324601150] [controller_server]: Goal was canceled. Stopping the robot.
+[controller_server-2] [WARN] [1797013863.324825441] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[collision_monitor-1] [INFO] [1797013863.383261625] [collision_monitor]: Robot to continue normal operation
+[bt_navigator-6] [INFO] [1797013918.842022963] [bt_navigator]: Begin navigating from current location (0.13, 1.32) to (0.00, 1.80)
+[controller_server-2] [INFO] [1797013919.193822867] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1797013919.211844457] [controller_server]: Optimizer reset
+[bt_navigator-6] [WARN] [1797013919.243670645] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for follow_path
+[controller_server-2] [INFO] [1797013919.265505770] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[bt_navigator-6] [WARN] [1797013919.271592425] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to local_costmap/clear_entirely_local_costmap.
+[bt_navigator-6] [WARN] [1797013919.294705005] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to local_costmap/clear_entirely_local_costmap.
+[controller_server-2] [INFO] [1797013919.281457197] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[behavior_server-5] [INFO] [1797013919.307079064] [behavior_server]: Running wait
+[bt_navigator-6] [WARN] [1797013919.346450155] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for wait
+[controller_server-2] [WARN] [1797013919.443262384] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[behavior_server-5] [ERROR] [1797013919.511486586] [behavior_server]: Received a preemption request for wait, however feature is currently not implemented. Aborting and stopping.
+[behavior_server-5] [WARN] [1797013919.524368936] [behavior_server]: [wait] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1797013919.525141184] [behavior_server]: Running wait
+[bt_navigator-6] [WARN] [1797013919.537008286] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for wait
+[bt_navigator-6] [WARN] [1797013919.561255739] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for wait
+[collision_monitor-1] [INFO] [1797013919.570389972] [collision_monitor]: Robot to slowdown for 85.000000 percents due to SlowZone polygon
+[bt_navigator-6] [ERROR] [1797013919.590995015] [bt_navigator]: Goal failed
+[bt_navigator-6] [WARN] [1797013919.591184973] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[collision_monitor-1] [INFO] [1797013919.637606134] [collision_monitor]: Robot to continue normal operation
+[behavior_server-5] [ERROR] [1797013919.731611535] [behavior_server]: Received a preemption request for wait, however feature is currently not implemented. Aborting and stopping.
+[behavior_server-5] [WARN] [1797013919.732213284] [behavior_server]: [wait] [ActionServer] Aborting handle.
+[behavior_server-5] [INFO] [1797013919.732516450] [behavior_server]: Running wait
+[collision_monitor-1] [INFO] [1797013919.749665875] [collision_monitor]: Robot to slowdown for 85.000000 percents due to SlowZone polygon
+[collision_monitor-1] [INFO] [1797013919.843963901] [collision_monitor]: Robot to continue normal operation
+[controller_server-2] [WARN] [1797013919.850010515] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[collision_monitor-1] [INFO] [1797013919.946298912] [collision_monitor]: Robot to slowdown for 85.000000 percents due to SlowZone polygon
+[behavior_server-5] [INFO] [1797013920.733939013] [behavior_server]: wait completed successfully
+[controller_server-2] [INFO] [1797013951.804177707] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1797013951.491 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [WARN] [1797013951.868160663] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1797013951.900781724] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1797013951.591 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-2] [WARN] [1797013952.194733183] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1797013952.576738967] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[collision_monitor-1] [WARN] [1797013952.673664317] [collision_monitor]: [depth_obstacles]: Latest source and current collision monitor node timestamps differ on 1.104136 seconds. Ignoring the source.
+[collision_monitor-1] [INFO] [1797013952.683763380] [collision_monitor]: Robot to continue normal operation
+[controller_server-2] [WARN] [1797013952.894916587] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[collision_monitor-1] [INFO] [1797013953.047092035] [collision_monitor]: Robot to slowdown for 85.000000 percents due to SlowZone polygon
+[controller_server-2] [WARN] [1797013953.339169164] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1797013953.640380067] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1797013953.739855078] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1797013962.025364093] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1797013962.255170426] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1797013962.484647343] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1797013962.932258991] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1797013962.988592379] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [ERROR] [1797013964.289487446] [controller_server]: Failed to make progress
+[controller_server-2] [WARN] [1797013964.296658224] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[collision_monitor-1] [INFO] [1797013964.339919804] [collision_monitor]: Robot to continue normal operation

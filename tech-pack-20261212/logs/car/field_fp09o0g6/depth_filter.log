@@ -1,0 +1,2 @@
+[INFO] [1797012795.581025417] [r550_depth_obstacle_filter]: depth obstacle filter: /camera/depth/points / /camera/depth_registered/points -> /r550/depth_obstacles in base_footprint
+The following exception was never retrieved: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389

@@ -1,0 +1,8 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-12-01-09-31-163873-wheeltec-7198
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [ekf_node-1]: process started with pid [7242]
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [ekf_node-1]: sending signal 'SIGINT' to process[ekf_node-1]
+[ekf_node-1] [INFO] [1797009055.642531420] [rclcpp]: signal_handler(signum=2)
+[ekf_node-1] [INFO] [1797009055.654190470] [rclcpp]: signal_handler(signum=2)
+[INFO] [ekf_node-1]: process has finished cleanly [pid 7242]

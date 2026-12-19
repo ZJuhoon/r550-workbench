@@ -1,0 +1,398 @@
+[INFO] [launch]: All log files can be found below ~/.ros/log/2026-12-11-22-09-12-280170-wheeltec-14111
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [collision_monitor-1]: process started with pid [14112]
+[INFO] [controller_server-2]: process started with pid [14114]
+[INFO] [smoother_server-3]: process started with pid [14116]
+[INFO] [planner_server-4]: process started with pid [14118]
+[INFO] [behavior_server-5]: process started with pid [14120]
+[INFO] [bt_navigator-6]: process started with pid [14122]
+[INFO] [waypoint_follower-7]: process started with pid [14124]
+[INFO] [lifecycle_manager-8]: process started with pid [14126]
+[collision_monitor-1] [INFO] [1796998157.701477060] [collision_monitor]: 
+[collision_monitor-1] 	collision_monitor lifecycle node launched. 
+[collision_monitor-1] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-8] [INFO] [1796998158.564990571] [lifecycle_manager_navigation]: Creating
+[lifecycle_manager-8] [INFO] [1796998158.890185606] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[smoother_server-3] [INFO] [1796998158.937595125] [smoother_server]: 
+[smoother_server-3] 	smoother_server lifecycle node launched. 
+[waypoint_follower-7] [INFO] [1796998159.090233225] [waypoint_follower]: 
+[waypoint_follower-7] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-7] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-3] 	Waiting on external lifecycle transitions to activate
+[smoother_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-7] [INFO] [1796998159.103138840] [waypoint_follower]: Creating
+[smoother_server-3] [INFO] [1796998159.231494120] [smoother_server]: Creating smoother server
+[planner_server-4] [INFO] [1796998159.264762113] [planner_server]: 
+[planner_server-4] 	planner_server lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-5] [INFO] [1796998159.635044263] [behavior_server]: 
+[behavior_server-5] 	behavior_server lifecycle node launched. 
+[behavior_server-5] 	Waiting on external lifecycle transitions to activate
+[behavior_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-6] [INFO] [1796998159.790822017] [bt_navigator]: 
+[bt_navigator-6] 	bt_navigator lifecycle node launched. 
+[bt_navigator-6] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-6] [INFO] [1796998159.791567722] [bt_navigator]: Creating
+[controller_server-2] [INFO] [1796998159.812038391] [controller_server]: 
+[controller_server-2] 	controller_server lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1796998159.863994184] [planner_server]: Creating
+[controller_server-2] [INFO] [1796998160.684654294] [controller_server]: Creating controller server
+[lifecycle_manager-8] [INFO] [1796998161.176966837] [lifecycle_manager_navigation]: Waiting for service collision_monitor/get_state...
+[planner_server-4] [INFO] [1796998161.585064300] [global_costmap.global_costmap]: 
+[planner_server-4] 	global_costmap lifecycle node launched. 
+[planner_server-4] 	Waiting on external lifecycle transitions to activate
+[planner_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-4] [INFO] [1796998161.668118012] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1796998163.180105851] [lifecycle_manager_navigation]: Waiting for service collision_monitor/get_state...
+[controller_server-2] [INFO] [1796998163.941706421] [local_costmap.local_costmap]: 
+[controller_server-2] 	local_costmap lifecycle node launched. 
+[controller_server-2] 	Waiting on external lifecycle transitions to activate
+[controller_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-2] [INFO] [1796998163.965908242] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-8] [INFO] [1796998164.139212099] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-8] [INFO] [1796998164.139442098] [lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-1] [INFO] [1796998164.142852043] [collision_monitor]: Configuring
+[collision_monitor-1] [INFO] [1796998164.273227611] [collision_monitor]: [StopZone]: Creating Polygon
+[collision_monitor-1] [INFO] [1796998164.302807327] [collision_monitor]: [SlowZone]: Creating Polygon
+[collision_monitor-1] [INFO] [1796998164.344681870] [collision_monitor]: [scan]: Creating Scan
+[collision_monitor-1] [INFO] [1796998164.374941168] [collision_monitor]: [depth_obstacles]: Creating PointCloud
+[lifecycle_manager-8] [INFO] [1796998164.417863831] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-2] [INFO] [1796998164.419269742] [controller_server]: Configuring controller interface
+[controller_server-2] [INFO] [1796998164.421683525] [controller_server]: getting goal checker plugins..
+[controller_server-2] [INFO] [1796998164.422020773] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-2] [INFO] [1796998164.422254981] [local_costmap.local_costmap]: Configuring
+[controller_server-2] [INFO] [1796998164.554241084] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[controller_server-2] [INFO] [1796998164.590745857] [local_costmap.local_costmap]: Subscribed to Topics: scan depth_obstacles
+[controller_server-2] [INFO] [1796998164.746151951] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-2] [INFO] [1796998164.746364909] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-2] [INFO] [1796998164.755381998] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-2] [INFO] [1796998164.861892161] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-2] [INFO] [1796998164.870258836] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-2] [INFO] [1796998164.875828272] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-2] [INFO] [1796998164.912593002] [controller_server]: Created controller : FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1796998164.929781976] [controller_server]: Created internal controller for rotation shimming: FollowPath of type nav2_mppi_controller::MPPIController
+[controller_server-2] [INFO] [1796998164.965044045] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-2] [INFO] [1796998164.984834925] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-2] [INFO] [1796998164.985054424] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-2] [INFO] [1796998165.008587540] [controller_server]: ObstaclesCritic instantiated with 1 power and 30.000000 / 1.500000 weights. Critic will collision check based on footprint cost.
+[controller_server-2] [INFO] [1796998165.008797205] [controller_server]: Critic loaded : mppi::critics::ObstaclesCritic
+[controller_server-2] [INFO] [1796998165.017031131] [controller_server]: GoalCritic instantiated with 1 power and 15.000000 weight.
+[controller_server-2] [INFO] [1796998165.017214589] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-2] [INFO] [1796998165.027761672] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-2] [INFO] [1796998165.027959421] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-2] [INFO] [1796998165.053183989] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 25.000000 weight
+[controller_server-2] [INFO] [1796998165.053368405] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-2] [INFO] [1796998165.068226554] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-2] [INFO] [1796998165.071813332] [controller_server]: PathAngleCritic instantiated with 1 power and 4.000000 weight. Reversing not allowed.
+[controller_server-2] [INFO] [1796998165.072005748] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-2] [INFO] [1796998165.074176198] [controller_server]: PreferForwardCritic instantiated with 1 power and 1.500000 weight.
+[controller_server-2] [INFO] [1796998165.074345197] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-2] [INFO] [1796998165.077659267] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1796998165.127959110] [MPPIController]: Configured MPPI Controller: FollowPath
+[controller_server-2] [INFO] [1796998165.167961119] [controller_server]: Created controller : CruisePath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1796998165.186498838] [controller_server]: Created internal controller for rotation shimming: CruisePath of type nav2_mppi_controller::MPPIController
+[controller_server-2] [INFO] [1796998165.226536680] [controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-2] [INFO] [1796998165.244923941] [controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-2] [INFO] [1796998165.245145732] [controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-2] [INFO] [1796998165.273604828] [controller_server]: ObstaclesCritic instantiated with 1 power and 30.000000 / 1.500000 weights. Critic will collision check based on footprint cost.
+[controller_server-2] [INFO] [1796998165.273810160] [controller_server]: Critic loaded : mppi::critics::ObstaclesCritic
+[controller_server-2] [INFO] [1796998165.284445535] [controller_server]: GoalCritic instantiated with 1 power and 15.000000 weight.
+[controller_server-2] [INFO] [1796998165.284636784] [controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-2] [INFO] [1796998165.296964236] [controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-2] [INFO] [1796998165.297149735] [controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-2] [INFO] [1796998165.318113819] [controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 25.000000 weight
+[controller_server-2] [INFO] [1796998165.318308943] [controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-2] [INFO] [1796998165.335618292] [controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-2] [INFO] [1796998165.352227101] [controller_server]: PathAngleCritic instantiated with 1 power and 4.000000 weight. Reversing not allowed.
+[controller_server-2] [INFO] [1796998165.352461267] [controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-2] [INFO] [1796998165.362229895] [controller_server]: PreferForwardCritic instantiated with 1 power and 1.500000 weight.
+[controller_server-2] [INFO] [1796998165.362454977] [controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-2] [INFO] [1796998165.364187637] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1796998165.393454480] [MPPIController]: Configured MPPI Controller: CruisePath
+[controller_server-2] [INFO] [1796998165.393584688] [controller_server]: Controller Server has FollowPath CruisePath  controllers available.
+[lifecycle_manager-8] [INFO] [1796998165.477633440] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-3] [INFO] [1796998165.478935643] [smoother_server]: Configuring smoother server
+[smoother_server-3] [INFO] [1796998165.605975642] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-3] [INFO] [1796998165.623063575] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-8] [INFO] [1796998165.721285312] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-4] [INFO] [1796998165.723046431] [planner_server]: Configuring
+[planner_server-4] [INFO] [1796998165.723248346] [global_costmap.global_costmap]: Configuring
+[planner_server-4] [INFO] [1796998165.810448211] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-4] [INFO] [1796998165.854880536] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-4] [INFO] [1796998165.869367979] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-4] [INFO] [1796998165.869536895] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-4] [INFO] [1796998165.883942379] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-4] [INFO] [1796998165.887091909] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 699 X 495 at 0.050000 m/pix
+[planner_server-4] [INFO] [1796998165.934682721] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-4] [INFO] [1796998165.934852137] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-4] [INFO] [1796998165.947714086] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-4] [INFO] [1796998166.043203168] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-4] [INFO] [1796998166.043439042] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1796998166.051913717] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-8] [INFO] [1796998166.169499588] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-5] [INFO] [1796998166.171074748] [behavior_server]: Configuring
+[behavior_server-5] [INFO] [1796998166.277839870] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-5] [INFO] [1796998166.287772830] [behavior_server]: Configuring spin
+[behavior_server-5] [INFO] [1796998166.402733711] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-5] [INFO] [1796998166.410104349] [behavior_server]: Configuring wait
+[lifecycle_manager-8] [INFO] [1796998166.483533893] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1796998166.485239428] [bt_navigator]: Configuring
+[lifecycle_manager-8] [INFO] [1796998167.258401469] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-7] [INFO] [1796998167.262085872] [waypoint_follower]: Configuring
+[waypoint_follower-7] [INFO] [1796998167.429891046] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-8] [INFO] [1796998167.439066968] [lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-1] [INFO] [1796998167.441105085] [collision_monitor]: Activating
+[collision_monitor-1] [INFO] [1796998167.441668291] [collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796998167.580532370] [lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-8] [INFO] [1796998167.580797702] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-2] [INFO] [1796998167.582014198] [controller_server]: Activating
+[controller_server-2] [INFO] [1796998167.582199197] [local_costmap.local_costmap]: Activating
+[controller_server-2] [INFO] [1796998167.582261613] [local_costmap.local_costmap]: Checking transform
+[controller_server-2] [INFO] [1796998167.582640237] [local_costmap.local_costmap]: start
+[controller_server-2] [INFO] [1796998167.803606702] [controller_server]: Activating controller: CruisePath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [WARN] [1796998167.803901909] [controller_server]: Parameter controller_server.verbose not found
+[controller_server-2] [INFO] [1796998167.805089113] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1796998167.806992605] [MPPIController]: Activated MPPI Controller: CruisePath
+[controller_server-2] [INFO] [1796998167.807096272] [controller_server]: Activating controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-2] [INFO] [1796998167.807206604] [MPPIController]: Activated MPPI Controller: FollowPath
+[controller_server-2] [INFO] [1796998167.807287979] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796998167.938374256] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-8] [INFO] [1796998167.938624838] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-3] [INFO] [1796998167.940625288] [smoother_server]: Activating
+[smoother_server-3] [INFO] [1796998167.940843871] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796998168.070576778] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-8] [INFO] [1796998168.070772027] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-4] [INFO] [1796998168.072602728] [planner_server]: Activating
+[planner_server-4] [INFO] [1796998168.072995269] [global_costmap.global_costmap]: Activating
+[planner_server-4] [INFO] [1796998168.073167060] [global_costmap.global_costmap]: Checking transform
+[planner_server-4] [INFO] [1796998168.073667099] [global_costmap.global_costmap]: start
+[planner_server-4] [INFO] [1796998169.131750074] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-4] [INFO] [1796998169.145689561] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796998169.274790597] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-8] [INFO] [1796998169.274998221] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-5] [INFO] [1796998169.276336341] [behavior_server]: Activating
+[behavior_server-5] [INFO] [1796998169.276469424] [behavior_server]: Activating spin
+[behavior_server-5] [INFO] [1796998169.276525049] [behavior_server]: Activating wait
+[behavior_server-5] [INFO] [1796998169.276590090] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796998169.409836568] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-8] [INFO] [1796998169.411133438] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-6] [INFO] [1796998169.412949223] [bt_navigator]: Activating
+[bt_navigator-6] [INFO] [1796998170.291634825] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[planner_server-4] [WARN] [1796998170.383029676] [planner_server]: No planners specified in action call. Server will use only plugin GridBased  in server. This warning will appear once.
+[lifecycle_manager-8] [INFO] [1796998170.446871968] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-8] [INFO] [1796998170.447123134] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-7] [INFO] [1796998170.449081418] [waypoint_follower]: Activating
+[waypoint_follower-7] [INFO] [1796998170.449409000] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-8] [INFO] [1796998170.633774487] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-8] [INFO] [1796998170.636079687] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-8] [INFO] [1796998170.636211853] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-6] [INFO] [1796998176.734550804] [bt_navigator]: Begin navigating from current location (0.12, 1.33) to (-0.00, 1.81)
+[controller_server-2] [INFO] [1796998176.794959112] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [WARN] [1796998176.795180653] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-2] [INFO] [1796998176.800403966] [controller_server]: Optimizer reset
+[collision_monitor-1] [INFO] [1796998176.913466737] [collision_monitor]: Robot to slowdown for 45.000000 percents due to SlowZone polygon
+[controller_server-2] [WARN] [1796998182.408883667] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998182.506768709] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998182.624459883] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998182.707346149] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998183.032191113] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998183.142438900] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998183.208566313] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998183.299009926] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998189.261723022] [controller_server]: Reached the goal!
+[bt_navigator-6] [INFO] [1796998189.305857855] [bt_navigator]: Goal succeeded
+[collision_monitor-1] [INFO] [1796998189.368493076] [collision_monitor]: Robot to continue normal operation
+[controller_server-2] [INFO] [1796998212.259636188] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser' at time 1796998211.811 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-4] [INFO] [1796998212.642502253] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser' at time 1796998212.309 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[bt_navigator-6] [INFO] [1796998217.651355931] [bt_navigator]: Begin navigating from current location (0.11, 1.70) to (0.35, 3.15)
+[controller_server-2] [INFO] [1796998217.684857476] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-2] [INFO] [1796998217.722174675] [controller_server]: Optimizer reset
+[collision_monitor-1] [INFO] [1796998217.822237439] [collision_monitor]: Robot to slowdown for 45.000000 percents due to SlowZone polygon
+[controller_server-2] [INFO] [1796998218.785219009] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998218.895618527] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998219.785721741] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998219.888149164] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[collision_monitor-1] [INFO] [1796998220.465085591] [collision_monitor]: Robot to stop due to StopZone polygon
+[collision_monitor-1] [INFO] [1796998220.570102714] [collision_monitor]: Robot to slowdown for 45.000000 percents due to SlowZone polygon
+[collision_monitor-1] [INFO] [1796998220.765814719] [collision_monitor]: Robot to stop due to StopZone polygon
+[collision_monitor-1] [INFO] [1796998220.865198737] [collision_monitor]: Robot to slowdown for 45.000000 percents due to SlowZone polygon
+[controller_server-2] [INFO] [1796998220.885221915] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998221.016306986] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998221.888997898] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998222.002358950] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998222.885243456] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998223.988616220] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998224.985439247] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998225.117473693] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998225.985420518] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998226.105076592] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998227.085392899] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998227.222903702] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998228.087028885] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998228.196035040] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998229.089760498] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998229.204701633] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998230.185206249] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998230.295202694] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998231.191237196] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998231.294132000] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998232.289139035] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998232.403449424] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998233.318753704] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998233.322787148] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998233.467414765] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998233.502324517] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998234.385669957] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998235.385774075] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998235.495414941] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998236.485388518] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998236.595476050] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998237.485216525] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998237.604551108] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998238.486165158] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998239.585276540] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998239.687165102] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998240.588257220] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998241.585245552] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998241.698923033] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998242.592413522] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998242.694925667] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998243.685290201] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998243.803107794] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998244.685241582] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998245.685231553] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998246.785354185] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998247.785842999] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998247.904392217] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998248.787017983] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998248.893682451] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998249.885361557] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998250.007809388] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998250.885634848] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998250.990070866] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998251.885353105] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998251.998225512] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998252.985359109] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998253.093620241] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998253.985267919] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998254.114000024] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998254.985218360] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998255.105197745] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998256.091391655] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998256.200792951] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998257.085234294] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998257.194779674] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998258.186454619] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998258.308914790] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998259.194728014] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998259.341509978] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998260.290914952] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998260.388695873] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998261.285352571] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998261.396665656] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998262.285221844] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998263.385345122] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998263.502750146] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998264.430077132] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998264.430266131] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998264.500781104] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998265.485339072] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998266.585388452] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998267.586662875] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998268.586521683] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998269.685768710] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998269.689313740] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998270.685245531] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998271.788518224] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998272.785212274] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998273.785394026] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998274.885857455] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998275.885297388] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998276.885332450] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998278.087358774] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998278.985375596] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998280.085233225] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998281.085228809] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998282.085892688] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998282.225780319] [controller_server]: Reached the goal!
+[bt_navigator-6] [INFO] [1796998282.252725856] [bt_navigator]: Goal succeeded
+[collision_monitor-1] [INFO] [1796998282.313617243] [collision_monitor]: Robot to continue normal operation
+[bt_navigator-6] [INFO] [1796998283.954836891] [bt_navigator]: Begin navigating from current location (0.19, 3.08) to (-3.54, 4.29)
+[controller_server-2] [INFO] [1796998283.998074417] [controller_server]: Received a goal, begin computing control effort.
+[collision_monitor-1] [INFO] [1796998284.123315888] [collision_monitor]: Robot to slowdown for 45.000000 percents due to SlowZone polygon
+[controller_server-2] [INFO] [1796998285.103153267] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998286.099633848] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998287.199635060] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998288.199842182] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998289.300899194] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998290.299719581] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998291.399696193] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998292.401811080] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998292.469272990] [controller_server]: Optimizer reset
+[controller_server-2] [WARN] [1796998292.518660000] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[collision_monitor-1] [INFO] [1796998292.565452976] [collision_monitor]: Robot to continue normal operation
+[collision_monitor-1] [INFO] [1796998292.612655700] [collision_monitor]: Robot to slowdown for 45.000000 percents due to SlowZone polygon
+[controller_server-2] [WARN] [1796998293.603919254] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998293.604119337] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998293.702201358] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998294.600771378] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998294.721863619] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998295.700078933] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998295.826405449] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998296.023217284] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998296.318834265] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998296.415852333] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998296.523246493] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998296.699723518] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998296.818758016] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998297.701780892] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998298.801766546] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998299.802039478] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998300.801106628] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998301.899709804] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998302.899641628] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998303.900254539] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998304.999637688] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998305.999644528] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998307.100459310] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998308.099647205] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998308.671081140] [controller_server]: Optimizer reset
+[controller_server-2] [WARN] [1796998308.749516147] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998308.836322252] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998308.979873515] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998309.022703424] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998309.108057243] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998309.304500384] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998309.442799456] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998309.522995374] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [WARN] [1796998309.625319557] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998310.301032049] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998310.404960103] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998311.299653712] [controller_server]: Passing new path to controller.
+[controller_server-2] [INFO] [1796998312.399659568] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998312.542442877] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998313.499634138] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998313.623598215] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998314.500052978] [controller_server]: Passing new path to controller.
+[controller_server-2] [WARN] [1796998314.602285747] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[controller_server-2] [INFO] [1796998315.425437137] [controller_server]: Optimizer reset
+[controller_server-2] [INFO] [1796998315.437047560] [controller_server]: Optimizer reset
+[controller_server-2] [ERROR] [1796998315.437548058] [controller_server]: Optimizer fail to compute path
+[controller_server-2] [WARN] [1796998315.450412060] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-6] [ERROR] [1796998315.469969000] [bt_navigator]: Goal failed
+[bt_navigator-6] [WARN] [1796998315.472931825] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[collision_monitor-1] [INFO] [1796998315.519841889] [collision_monitor]: Robot to continue normal operation
+[behavior_server-5] [INFO] [1796998317.061296583] [behavior_server]: Running spin
+[behavior_server-5] [INFO] [1796998317.062162414] [behavior_server]: Turning 1.57 for spin behavior.
+[collision_monitor-1] [INFO] [1796998317.114049672] [collision_monitor]: Robot to slowdown for 45.000000 percents due to SlowZone polygon
+[behavior_server-5] [ERROR] [1796998317.163156730] [behavior_server]: Pose Goes Off Grid.
+[behavior_server-5] [WARN] [1796998317.163833311] [behavior_server]: Collision Ahead - Exiting Spin
+[behavior_server-5] [WARN] [1796998317.163959227] [behavior_server]: spin failed
+[behavior_server-5] [WARN] [1796998317.164201227] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[collision_monitor-1] [INFO] [1796998317.224406876] [collision_monitor]: Robot to continue normal operation

@@ -1,0 +1,18 @@
+[INFO] [1797013150.874875427] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797013150.883179392] [amcl]: Creating
+[INFO] [1797013153.437868032] [amcl]: Configuring
+[INFO] [1797013153.438340365] [amcl]: initTransforms
+[INFO] [1797013153.518914760] [amcl]: initPubSub
+[INFO] [1797013153.574440094] [amcl]: Subscribed to map topic.
+[INFO] [1797013153.612408748] [amcl]: Received a 699 X 495 map @ 0.050 m/pix
+[INFO] [1797013153.748506060] [amcl]: Activating
+[INFO] [1797013153.748746311] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1797013155.908162482] [amcl]: initialPoseReceived
+[INFO] [1797013155.908704815] [amcl]: Setting pose (1797013155.908694): 0.122 1.314 1.808
+[INFO] [1797013157.465503637] [amcl]: createLaserObject
+[INFO] [1797013193.685207458] [rclcpp]: signal_handler(signum=2)
+Warning: class_loader.ClassLoader: SEVERE WARNING!!! Attempting to unload library while objects created by this loader exist in the heap! You should delete your objects before attempting to unload the library or destroying the ClassLoader. The library will NOT be unloaded.
+         at line 127 in ./src/class_loader.cpp

@@ -125,3 +125,28 @@ weights, ROS build tree, virtual environment and training data are **not** inclu
   voice data, logs and partially un-redacted configuration, and it exceeds GitHub's file limit.
 - Map, waypoint and inventory files are the team's competition setup — review before reuse outside
   the project.
+
+---
+
+## Engineering notes and handover material (added 2026-12-20, sanitised)
+
+- **`tech-pack-20261212/`** — the technical change & diagnosis pack written on 2026-12-12:
+  the 445-line main document (change list and rationale, fault-diagnosis log, current parameter
+  table, start-up-to-drive checklist, known issues), the changed code snapshots in `code/`
+  (`field_run.py`, `r550_cruise_task.py`, `r550_workbench.py`, `voice_edge_demo.py`, RViz
+  launcher/config), 18 probe / patch / simulation scripts in `scripts/`, and the last 20 car-side
+  run logs in `logs/` (navigation, amcl, ekf, lidar, map, params).
+- **`handover/`** — three engineering handover documents: YOLO weight rollout & camera-stack fix
+  plan, navigation & vision handover, cloud sync handover. IP addresses, server address, the public
+  domain, the hotspot SSID and SSH key paths are replaced by placeholders.
+- **`yolo/training-report.md`** — YOLO11s seven-class training report: 283 images (170 train /
+  53 val / 60 test), **mAP50 0.990, mAP50-95 0.772**; at the workbench's 320 input / 0.70
+  confidence / IoU ≥ 0.50 the new model matches **53/60** targets with 0 extra boxes (old model
+  50/60).
+- **`patches/`** — confidence-threshold patch (0.60–0.80), four-room cruise & obstacle-avoidance
+  patch (zip), fixed-point cruise optimisation patch (zip), four-room route map.
+
+Dataset photographs, model weights and run captures are **not** committed. `r550_workbench` code
+in this pack is the 2026-12-12 snapshot — newer than the curated `workbench/` copy; both are kept
+for the record. `tech-pack-20261212/logs/.../r550_field_logs20.tar.gz` was dropped because the same
+logs are present unpacked.
