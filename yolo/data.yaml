@@ -1,0 +1,12 @@
+path: .
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: book
+  1: orange
+  2: banana
+  3: apple
+  4: cup
+  5: keyboard
+  6: scissors

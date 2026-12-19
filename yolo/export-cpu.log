@@ -1,0 +1,15 @@
+Ultralytics 8.4.211 🚀 Python-3.10.12 torch-2.5.1+cpu CPU (Intel Core Ultra 9 275HX)
+WARNING ⚠️ This model has no one-to-one head; using one-to-many outputs.
+YOLO11s summary (fused): 100 layers, 9,415,509 parameters, 0 gradients, 5.3 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'r550_yolo11s_7class_cpu.pt' with input shape (1, 3, 320, 320) BCHW and output shape(s) (1, 11, 2100) (18.3 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.17.0 opset 11...
+[34m[1mONNX:[0m export success ✅ 2.5s, saved as 'r550_yolo11s_7class_cpu.onnx' (36.0 MB)
+
+Export complete (6.9s)
+Results saved to [1m~/r550-yolo-7class/rdkx5-deploy/r550_yolo11s_7class_cpu.onnx[0m
+Predict:         yolo predict task=detect model=r550_yolo11s_7class_cpu.onnx imgsz=320 
+Validate:        yolo val task=detect model=r550_yolo11s_7class_cpu.onnx imgsz=320  
+Visualize:       https://netron.app
+CPU_ONNX_EXPORT_OK r550_yolo11s_7class_cpu.onnx

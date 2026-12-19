@@ -60,10 +60,32 @@ tests and helper tools; it is not an original-code metric.
 
 ---
 
+## Other project code from the VM backup
+
+Two more self-contained pieces were taken out of the internal VM archive, reviewed and
+sanitised (see [`SANITIZATION.md`](SANITIZATION.md)):
+
+- **`cloud/`** — the *R550 cloud dashboard*: a FastAPI server (`app.py`) that accepts only
+  whitelisted browser actions (never shell, never direct `/cmd_vel`), a polling bridge
+  (`cloud_bridge.py`) that writes the command file the workbench already watches, a static
+  page, a nginx deployment helper and tests. Tokens/session secrets come from environment
+  variables only.
+- **`yolo/`** — the seven-class object detector deployment on the RDK X5 board:
+  `r550_7class_detect.py` (ONNX/CPU path) and `r550_7class_bpu.py` (BPU path, 320×320 NV12,
+  DFL decoding), `data.yaml`, model-export logs and `reference/` (model-conversion config and
+  reference scripts carrying their original Apache-2.0 headers).
+
+Excluded from the archive: virtualenvs, ROS build trees, vendor/upstream ROS packages, model
+weights, the photo dataset, camera and audio dumps, screenshots and logs. The 2.5 GB archive
+itself is not published.
+
 ## Repository layout
 
 ```
 README.md
+SANITIZATION.md    what was kept / removed / scrubbed from the internal VM backup
+cloud/        R550 cloud dashboard (sanitised: endpoint → example.com)
+yolo/         RDK X5 YOLO11s seven-class deployment scripts, data.yaml, export logs
 docs/         Chinese software-copyright package (draft):
                 00_先读说明.txt
                 01_工作台使用说明_核对稿.pdf / .docx   operator guide

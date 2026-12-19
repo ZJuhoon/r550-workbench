@@ -1,0 +1,18 @@
+[1;31m[Cauchy] Replaced Attention_forward in attn[0m
+[1;31m[Cauchy] Replaced Detect_forward in 23[0m
+Ultralytics 8.4.211 🚀 Python-3.10.12 torch-2.5.1+cpu CPU (Intel Core Ultra 9 275HX)
+WARNING ⚠️ This model has no one-to-one head; using one-to-many outputs.
+💡 ProTip: Export to OpenVINO format for best performance on Intel hardware. Learn more at https://docs.ultralytics.com/integrations/openvino
+YOLO11s summary (fused): 100 layers, 9,415,509 parameters, 0 gradients, 5.3 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'r550_yolo11s_7class.pt' with input shape (1, 3, 320, 320) BCHW and output shape(s) ((1, 40, 40, 7), (1, 40, 40, 64), (1, 20, 20, 7), (1, 20, 20, 64), (1, 10, 10, 7), (1, 10, 10, 64)) (18.3 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.17.0 opset 11...
+[34m[1mONNX:[0m export success ✅ 3.4s, saved as 'r550_yolo11s_7class.onnx' (36.0 MB)
+
+Export complete (6.2s)
+Results saved to [1m~/r550-yolo-7class/rdkx5-deploy/r550_yolo11s_7class.onnx[0m
+Predict:         yolo predict task=detect model=r550_yolo11s_7class.onnx imgsz=320 
+Validate:        yolo val task=detect model=r550_yolo11s_7class.onnx imgsz=320  
+Visualize:       https://netron.app
+BPU_ONNX_EXPORT_OK r550_yolo11s_7class.onnx
