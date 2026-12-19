@@ -1,0 +1,22 @@
+#!/bin/bash
+set -e
+source "$HOME/.config/r550/setup.bash"
+set -o pipefail
+cd "$HOME/.local/share/r550_workbench"
+files=(field_run.py r550_search_nav.py r550_status_probe.py jpeg_sender.py r550_camera_loop.sh r550_depth_obstacle_filter.py r550_route_planner.py r550_cruise_task.py r550_spin_scan.py r550_nav_to_pose.py)
+for xml in r550_short_navigation.xml r550_cruise_navigation.xml; do
+  if [[ -f "$xml" ]]; then files+=("$xml"); fi
+done
+tar czf - "${files[@]}" | ssh -T -o BatchMode=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=8 r550 '
+set -e
+root="$HOME/.local/share/r550_dec09"
+mkdir -p "$root/field" "$HOME/robocup_nav/scripts"
+d=$(mktemp -d "$root/.sync.XXXXXX")
+cd "$d"
+tar xzf -
+mv jpeg_sender.py "$root/"
+mv r550_spin_scan.py r550_nav_to_pose.py "$HOME/robocup_nav/scripts/"
+mv ./* "$root/field/"
+rmdir "$d"
+set +e
+source /opt/ros/humble/setup.bash; source "$HOME/wheeltec_ros2/install/setup.bash"; cd "$HOME/.local/share/r550_dec09/field"; chmod +x r550_camera_loop.sh r550_depth_obstacle_filter.py r550_cruise_task.py; chmod +x "$HOME/robocup_nav/scripts/r550_spin_scan.py"; python3 -m py_compile field_run.py r550_depth_obstacle_filter.py r550_route_planner.py r550_cruise_task.py r550_status_probe.py ../jpeg_sender.py "$HOME/robocup_nav/scripts/r550_spin_scan.py"; python3 r550_cruise_task.py; echo FIELD_RUN_UPDATE_OK'

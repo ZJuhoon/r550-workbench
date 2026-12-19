@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=R550 智能寻物工作台
+Exec=/home/wheeltec/.local/bin/r550-workbench
+Icon=applications-engineering
+Terminal=false
+Categories=Science;Development;

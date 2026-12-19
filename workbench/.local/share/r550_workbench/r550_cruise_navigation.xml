@@ -1,0 +1,10 @@
+<root main_tree_to_execute="Cruise">
+  <BehaviorTree ID="Cruise">
+    <PipelineSequence name="CruiseWithReplanning">
+      <RateController hz="1.0">
+        <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased" server_timeout="1500"/>
+      </RateController>
+      <FollowPath path="{path}" controller_id="CruisePath" server_timeout="1000"/>
+    </PipelineSequence>
+  </BehaviorTree>
+</root>

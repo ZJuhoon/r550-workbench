@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -e
+export R550_WORKBENCH_LINK="${R550_WORKBENCH_LINK:-usb}"
+case "$R550_WORKBENCH_LINK" in
+  usb|wifi) ;;
+  *) echo "Use R550_WORKBENCH_LINK=usb or wifi" >&2; exit 2 ;;
+esac
+exec "$HOME/robocup_yolo/.venv/bin/python" "$HOME/.local/share/r550_workbench/r550_workbench.py" "$@"

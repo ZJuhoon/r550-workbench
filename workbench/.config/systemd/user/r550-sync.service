@@ -1,0 +1,11 @@
+[Unit]
+Description=R550 cloud workbench bridge
+[Service]
+WorkingDirectory=%h/.local/share/r550_workbench
+EnvironmentFile=%h/.config/r550/cloud_bridge.env
+ExecStart=/usr/bin/python3 -u r550_sync.py
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+[Install]
+WantedBy=default.target

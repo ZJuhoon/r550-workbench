@@ -1,0 +1,2 @@
+#!/bin/bash
+exec ssh -Y -t -o BatchMode=yes -o ConnectTimeout=5 -o ServerAliveInterval=3 -o ServerAliveCountMax=2 r550 'source /opt/ros/humble/setup.bash; source "$HOME/wheeltec_ros2/install/setup.bash"; export ROS_DOMAIN_ID=186 ROS_LOCALHOST_ONLY=1 QT_QPA_PLATFORM=xcb LIBGL_ALWAYS_SOFTWARE=1; exec python3 -u "$HOME/.local/share/r550_dec09/field/field_run.py"'

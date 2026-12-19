@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -eo pipefail
+if ! command -v gzserver >/dev/null; then
+    printf '%s\n' 'Gazebo Classic (gzserver) is required for the simulation.' >&2
+    exit 1
+fi
+source /opt/ros/humble/setup.bash
+export ROS_DOMAIN_ID=189 ROS_LOCALHOST_ONLY=1
+export GAZEBO_MASTER_URI=http://127.0.0.1:11347
+export GAZEBO_MODEL_DATABASE_URI=
+export GAZEBO_MODEL_PATH="/usr/share/gazebo-11/models${GAZEBO_MODEL_PATH:+:$GAZEBO_MODEL_PATH}"
+export GAZEBO_RESOURCE_PATH="/usr/share/gazebo-11${GAZEBO_RESOURCE_PATH:+:$GAZEBO_RESOURCE_PATH}"
+export GAZEBO_PLUGIN_PATH="/opt/ros/humble/lib${GAZEBO_PLUGIN_PATH:+:$GAZEBO_PLUGIN_PATH}"
+export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-offscreen}"
+export LIBGL_ALWAYS_SOFTWARE="${LIBGL_ALWAYS_SOFTWARE:-1}"
+export YOLO_AUTOINSTALL=false
+
+report_dir="$HOME/R550-20261210"
+workbench="$HOME/.local/share/r550_workbench"
+python="$HOME/robocup_yolo/.venv/bin/python"
+timeout --kill-after=10s 100s "$python" -u "$workbench/r550_workbench_sim_test.py" "$@" \
+    2>&1 | tee "$report_dir/gazebo-verification.log"
+grep -q '^SIM_TEST_PASS ' "$report_dir/gazebo-verification.log"
+cp /tmp/r550_workbench_sim_report.json "$report_dir/gazebo-verification.json"
+cp /tmp/r550_workbench_sim_test.png "$report_dir/gazebo-verification.png"

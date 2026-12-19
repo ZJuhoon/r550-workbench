@@ -1,0 +1,18 @@
+[Unit]
+Description=R550 Workbench Cloud Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dev
+WorkingDirectory=%h/cloud_robocup
+EnvironmentFile=%h/.config/r550/cloud_bridge.env
+ExecStart=/usr/bin/python3 %h/cloud_robocup/cloud_bridge.py --base-url https://sievox.cn/robocup
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=false
+
+[Install]
+WantedBy=default.target

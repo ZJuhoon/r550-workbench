@@ -1,0 +1,105 @@
+# R550 Intelligent Object-Finding Workbench
+
+A PyQt5 desktop **control and monitoring workbench** for a Wheeltec R550 mobile robot, built for
+RoboCup. The operator sees the robot's status and camera view on an Ubuntu desktop, types a room
+and an object to look for, and follows the arrival, recognition and stop results.
+
+The workbench is the orchestrator and monitor — it is not a direct velocity publisher. Motion is
+delegated to the existing `field_run.py` and the Nav2 safety stack, which require completed
+localisation and a passed short motion test before searching is allowed.
+
+![Workbench UI — offline layout preview](docs/04_工作台界面_离线.png)
+
+---
+
+## What it does
+
+- **Connection and bring-up** — link status (USB network by default, Wi-Fi optional), start the
+  vision / YOLO process, start navigation, watch map, localisation and chassis state.
+- **Localisation gate and short motion test** — verifies the robot is on the matching start marker
+  before "quick localisation"; after "localisation READY" the operator runs a guarded automatic
+  **0.5 m** short test. Only when that passes does the workbench unlock object finding.
+- **Natural-language task selection** — e.g. `去客厅寻找` = two full laps around the room for all
+  object classes; `去书房找书` = search for a specific object. The parsed task type, room and
+  object are shown for confirmation before execution.
+- **Segment-wise room navigation** — routes through intermediate waypoints chosen from the current
+  pose and the room's passages; at every stop it re-reads the pose and the costmap and plans the
+  next leg. If the room centre is occupied by a dynamic obstacle it tries a reachable nearby goal;
+  otherwise it logs the failing start/goal per segment.
+- **Full-room scan and voice announcement** — after arrival the robot checks clearance, then spins
+  in two laps. On a **new, not-yet-announced** object class the run pauses, confirms it is
+  stationary and plays a voice line (room + object), then continues the remaining angle. The
+  detected list is shown at the end of the two laps. A targeted-object task has its own
+  observation path.
+- **Room switching and cruise** — the four-room cruise (including exit) is a separate flow with
+  resume support (`继续上次巡航`); re-submitting an interrupted find task replans instead of
+  resuming a previous lap angle.
+- **Stopping and diagnostics** — stop current task / stop everything, segmented logs, and
+  troubleshooting hints for resource occupation, global-planning failures and sensor loss.
+
+The operator guide (Chinese) is [`docs/01_工作台使用说明_核对稿.pdf`](docs/01_工作台使用说明_核对稿.pdf)
+([editable .docx](docs/01_工作台使用说明_核对稿.docx)).
+
+---
+
+## Architecture
+
+| Part | Where | Role |
+|---|---|---|
+| Desktop workbench | `workbench/.local/share/r550_workbench/r550_workbench.py` (~143 KB, PyQt5) | orchestration, monitoring, task input, UI |
+| Motion / field run | `field_run.py`, `r550_nav_to_pose.py`, `r550_route_planner.py`, `r550_cruise_task.py` | Nav2 task flow, waypoint routing, cruise |
+| Vision | `r550_search_nav.py`, `r550_spin_scan.py`, `r550_depth_obstacle_filter.py`, `r550_sensor_timing.py` | scan loop, depth obstacle filtering, timing |
+| Voice | `voice_cache.py`, `robocup_voice/voice_edge_demo.py` | cached voice playback |
+| Link / status | `r550_remote_link.py`, `r550_status_probe.py`, `jpeg_sender.py`, `jpeg_wire.py` | robot link, JPEG stream, status probe |
+| Cloud bridge | `cloud_bridge.py`, `r550_sync.py`, `cloud_bridge.service.example` | status sync (token from env `ROBOCUP_BRIDGE_TOKEN`) |
+| Contract & tests | `r550_workbench_contract.py`, `test_*.py` | state contract and offline tests |
+| Robot assets | `workbench/maps/`, `workbench/robocup_nav/` | occupancy map (`.pgm` + `.yaml`), launch file, room waypoints |
+
+**Scale of this snapshot:** 31 Python files, ≈ 12.8 k physical lines — including blanks, comments,
+tests and helper tools; it is not an original-code metric.
+
+---
+
+## Repository layout
+
+```
+README.md
+docs/         Chinese software-copyright package (draft):
+                00_先读说明.txt
+                01_工作台使用说明_核对稿.pdf / .docx   operator guide
+                01_主程序源码节选_核对稿.pdf          60-page source excerpt (r550_workbench.py)
+                03_文件清单.csv                       file manifest
+                04_工作台界面_离线.png                 UI screenshot (offline layout preview)
+workbench/    files as deployed on the Ubuntu VM (paths relative to /home/wheeltec):
+                .local/bin/          r550-workbench, r550-field-run, r550-field-update,
+                                     r550-sim-check, p6-watch
+                .local/share/r550_workbench/   main program, modules, tests
+                .config/systemd/user/          r550-sync.service
+                Desktop/             launcher, r550_speed_live.py, p6_planner_watch.py
+                maps/ robocup_nav/ robocup_voice/ inventory/
+```
+
+## Run (as deployed)
+
+```bash
+~/.local/bin/r550-workbench                       # default: USB network link
+R550_WORKBENCH_LINK=wifi ~/.local/bin/r550-workbench
+```
+
+The workbench runs on the robot's **Ubuntu 22.04** desktop with ROS 2, PyQt5, OpenCV and NumPy.
+This repository is a snapshot of the deployed files only — the robot OS image, YOLO model
+weights, ROS build tree, virtual environment and training data are **not** included.
+
+## Notes and boundaries
+
+- The documents are a **draft package for software-copyright registration (核对稿)**. Version,
+  copyright holder, co-development split and completion date are not confirmed there.
+- The screenshot was generated by an offline instance — it shows the *not connected* state and is
+  a layout preview only, not a live run.
+- No credentials are committed. Cloud sync reads `ROBOCUP_BRIDGE_TOKEN` from the environment; the
+  example env file is blank.
+- The **2.5 GB internal VM project backup** (`R550-VM-project.tar.zst`) is deliberately not
+  uploaded: it contains the ROS build tree, virtualenv, YOLO models and training data, camera and
+  voice data, logs and partially un-redacted configuration, and it exceeds GitHub's file limit.
+- Map, waypoint and inventory files are the team's competition setup — review before reuse outside
+  the project.
